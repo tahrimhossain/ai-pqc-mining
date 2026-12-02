@@ -1,0 +1,13 @@
+repository,agent,agent_scope,config_marker,n_paths,n_paths_still_present,example_paths,first_added,last_deleted,present_at_head,possibly_present_during_window,evidence_type,evidence_class,rename_threshold_pct,rule_version
+161sam/pentest-lab-blue-red-team-training,OpenAI Codex,autonomous_implementation,AGENTS.md,1,1,docs-site/AGENTS.md,2026-01-03T10:28:15+01:00,,1,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+4p3Ir0n/quantumshield,Claude Code,interactive_assistant,CLAUDE.md,1,1,CLAUDE.md,2026-07-20T13:37:32+05:30,,1,0,config_file,REPO_ADOPTION,50,2026-07-23.r5
+Abs449/SecureEV-OTA,Claude Code,interactive_assistant,CLAUDE.md,1,1,CLAUDE.md,2026-02-27T13:47:16+05:30,,1,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+Abs449/SecureEV-OTA,Claude Code,interactive_assistant,.claude,2,2,.claude/settings.json;.claude/settings.local.json,2026-02-27T13:47:16+05:30,,1,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,Claude Code,interactive_assistant,CLAUDE.md,1,1,CLAUDE.md,2026-04-08T23:41:16-04:00,,1,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,Claude Code,interactive_assistant,.claude,7,6,.claude/agents/eab-security-governance-reviewer.md;.claude/agents/eab-verification-mapper.md;.claude/hooks/eab-guard-preuse.sh;.claude/hooks/eab-python-postuse.sh;.claude/settings.json,2026-04-24T04:48:31-04:00,2026-04-24T05:04:19-04:00,1,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,OpenAI Codex,autonomous_implementation,AGENTS.md,14,14,AGENTS.md;constitutional/AGENTS.md;context_memory/AGENTS.md;deliberation_layer/AGENTS.md;maci/AGENTS.md,2026-04-08T23:41:16-04:00,,1,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+aepokcorporation/aepok_sentinel,Replit,autonomous_implementation,.replit,1,1,.replit,2025-04-02T00:53:19+00:00,2025-04-01T22:17:58-04:00,0,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+aethelred-foundation/aethelred,Claude Code,interactive_assistant,.claude,1,0,.claude/settings.local.json,2026-03-03T17:59:32+04:00,2026-03-12T21:36:21+04:00,0,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+akige/sisoul,Claude Code,interactive_assistant,.claude,3,0,pwa/node_modules/nanoid/.claude/settings.local.json;pwa/node_modules/resolve/.claude/notes.md;pwa/node_modules/resolve/.claude/settings.local.json,2026-05-19T00:19:47-04:00,2026-06-05T05:07:04-04:00,0,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+Ame1ia4/DESperate,Claude Code,interactive_assistant,CLAUDE.md,1,1,CLAUDE.md,2026-05-24T16:18:01+01:00,,1,1,config_file,REPO_ADOPTION,50,2026-07-23.r5
+Ame1ia4/DESperate,Claude Code,interactive_assistant,.claude,1,0,.claude/settings.local.json,2026-05-24T16:18:01+01:00,2026-05-24T17:28:39+01:00,0,1,config_file,REPO_ADOPTION,50,2026-07-23.r5

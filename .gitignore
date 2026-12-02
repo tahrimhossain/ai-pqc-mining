@@ -1,0 +1,5 @@
+.env*
+*.sqlite*
+**/repositories/
+__pycache__/
+.DS_Store

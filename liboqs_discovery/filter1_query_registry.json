@@ -1,0 +1,222 @@
+{
+  "run_timestamp_utc": "2026-07-23T19:40:58.515654+00:00",
+  "github_api_version": "2022-11-28",
+  "filter_1a": {
+    "description": "Dependency/package evidence for liboqs-python",
+    "query_results": [
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "REQ_TXT_PACKAGE",
+        "query": "\"liboqs-python\" filename:requirements.txt",
+        "status": "COMPLETED",
+        "github_total_count": 276,
+        "retrieved_rows": 280,
+        "pages_fetched": 3,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "PYPROJECT_PACKAGE",
+        "query": "\"liboqs-python\" filename:pyproject.toml",
+        "status": "COMPLETED",
+        "github_total_count": 112,
+        "retrieved_rows": 119,
+        "pages_fetched": 2,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "SETUP_PY_PACKAGE",
+        "query": "\"liboqs-python\" filename:setup.py",
+        "status": "COMPLETED",
+        "github_total_count": 21,
+        "retrieved_rows": 21,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "SETUP_CFG_PACKAGE",
+        "query": "\"liboqs-python\" filename:setup.cfg",
+        "status": "COMPLETED",
+        "github_total_count": 0,
+        "retrieved_rows": 0,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "PIPFILE_PACKAGE",
+        "query": "\"liboqs-python\" filename:Pipfile",
+        "status": "COMPLETED",
+        "github_total_count": 2,
+        "retrieved_rows": 2,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "PIPFILE_LOCK_PACKAGE",
+        "query": "\"liboqs-python\" filename:Pipfile.lock",
+        "status": "COMPLETED",
+        "github_total_count": 1,
+        "retrieved_rows": 1,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "POETRY_LOCK_PACKAGE",
+        "query": "\"liboqs-python\" filename:poetry.lock",
+        "status": "COMPLETED",
+        "github_total_count": 6,
+        "retrieved_rows": 6,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "UV_LOCK_PACKAGE",
+        "query": "\"liboqs-python\" filename:uv.lock",
+        "status": "COMPLETED",
+        "github_total_count": 16,
+        "retrieved_rows": 16,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "ENV_YML_PACKAGE",
+        "query": "\"liboqs-python\" filename:environment.yml",
+        "status": "COMPLETED",
+        "github_total_count": 1,
+        "retrieved_rows": 1,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "ENV_YAML_PACKAGE",
+        "query": "\"liboqs-python\" filename:environment.yaml",
+        "status": "COMPLETED",
+        "github_total_count": 0,
+        "retrieved_rows": 0,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "CONDA_YML_PACKAGE",
+        "query": "\"liboqs-python\" filename:conda.yml",
+        "status": "COMPLETED",
+        "github_total_count": 0,
+        "retrieved_rows": 0,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "CONDA_YAML_PACKAGE",
+        "query": "\"liboqs-python\" filename:conda.yaml",
+        "status": "COMPLETED",
+        "github_total_count": 0,
+        "retrieved_rows": 0,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1A_PACKAGE",
+        "query_id": "LIBOQS_PYTHON_URL",
+        "query": "\"open-quantum-safe/liboqs-python\"",
+        "status": "COMPLETED",
+        "github_total_count": 858,
+        "retrieved_rows": 875,
+        "pages_fetched": 9,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      }
+    ],
+    "file_evidence_rows": 1321,
+    "unique_repositories": 632
+  },
+  "filter_1b": {
+    "description": "Direct Python import evidence for oqs or oqs submodules",
+    "query_results": [
+      {
+        "filter_id": "FILTER_1B_IMPORT",
+        "query_id": "IMPORT_OQS",
+        "query": "\"import oqs\" language:Python",
+        "status": "COMPLETED",
+        "github_total_count": 1468,
+        "retrieved_rows": 1000,
+        "pages_fetched": 10,
+        "incomplete_results": false,
+        "truncated_at_1000": true
+      },
+      {
+        "filter_id": "FILTER_1B_IMPORT",
+        "query_id": "FROM_OQS",
+        "query": "\"from oqs import\" language:Python",
+        "status": "COMPLETED",
+        "github_total_count": 163,
+        "retrieved_rows": 173,
+        "pages_fetched": 2,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1B_IMPORT",
+        "query_id": "FROM_OQS_OQS",
+        "query": "\"from oqs.oqs import\" language:Python",
+        "status": "COMPLETED",
+        "github_total_count": 27,
+        "retrieved_rows": 27,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1B_IMPORT",
+        "query_id": "FROM_OQS_RAND",
+        "query": "\"from oqs.rand import\" language:Python",
+        "status": "COMPLETED",
+        "github_total_count": 0,
+        "retrieved_rows": 0,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      },
+      {
+        "filter_id": "FILTER_1B_IMPORT",
+        "query_id": "FROM_OQS_SERIALIZE",
+        "query": "\"from oqs.serialize import\" language:Python",
+        "status": "COMPLETED",
+        "github_total_count": 4,
+        "retrieved_rows": 4,
+        "pages_fetched": 1,
+        "incomplete_results": false,
+        "truncated_at_1000": false
+      }
+    ],
+    "file_evidence_rows": 1204,
+    "unique_repositories": 592
+  },
+  "union": {
+    "unique_repositories": 876,
+    "package_only": 284,
+    "import_only": 244,
+    "package_and_import": 348
+  }
+}

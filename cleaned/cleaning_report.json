@@ -1,0 +1,60 @@
+{
+  "cleaned_at": "2026-08-05T21:08:03.924505Z",
+  "files": {
+    "agent_evidence": {
+      "original_rows": 42388,
+      "cleaned_rows": 38036,
+      "dropped_unidentified": 4352,
+      "exact_duplicates_removed": 0,
+      "logical_duplicates_removed": 0,
+      "embedded_newlines_in": [
+        "evidence_context"
+      ],
+      "note": "Embedded newlines in evidence_context are preserved (valid content)"
+    },
+    "commits": {
+      "original_rows": 130259,
+      "cleaned_rows": 130259,
+      "exact_duplicates_removed": 0,
+      "logical_duplicates_removed": 0,
+      "embedded_newlines_in": [
+        "message_excerpt"
+      ],
+      "note": "Embedded newlines in message_excerpt are preserved (valid content)"
+    },
+    "pull_requests": {
+      "original_rows": 10896,
+      "cleaned_rows": 10896,
+      "exact_duplicates_removed": 0,
+      "logical_duplicates_removed": 0,
+      "embedded_newlines_in": [
+        "pr_body_excerpt"
+      ],
+      "note": "Embedded newlines in pr_body_excerpt are preserved (valid content)"
+    },
+    "commit_pr_membership": {
+      "original_rows": 24170,
+      "cleaned_rows": 24170,
+      "exact_duplicates_removed": 0,
+      "logical_duplicates_removed": 0
+    },
+    "repo_config": {
+      "original_rows": 218,
+      "cleaned_rows": 218,
+      "exact_duplicates_removed": 0,
+      "logical_duplicates_removed": 0
+    }
+  },
+  "referential_integrity": {
+    "focal_commit_shas_orphaned": 0,
+    "pr_member_commit_shas_orphaned": 1790,
+    "pr_envelope_prs_orphaned": 5306,
+    "commit_pr_membership_sha_orphaned": 0,
+    "commit_pr_membership_pr_orphaned": 0,
+    "notes": [
+      "5306 pr_envelope rows in agent_evidence reference PRs not in pull_requests.csv (67 repos \u2014 PRs collected via evidence scan but not included in PR harvest).",
+      "1790 pr_member_commit rows reference commit SHAs not in commits.csv (20 repos \u2014 commits collected via PR scan but not in commit harvest).",
+      "Both are collection-scope artifacts, not data errors. These rows are retained; flag with caution if using for cross-table joins."
+    ]
+  }
+}

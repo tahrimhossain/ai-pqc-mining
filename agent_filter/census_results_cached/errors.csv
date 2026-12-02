@@ -1,0 +1,35 @@
+repository,error,at
+abraxis717/Ouroboros,PR #4 pagination returned 250 of 291 commits.,2026-07-28T18:00:05.651084+00:00
+ACGSpgp/enhanced-agent-bus,"git clone --bare --filter=blob:none --no-tags failed: remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/ACGSpgp/enhanced-agent-bus.git/'
+",2026-07-28T18:00:57.966375+00:00
+animicaorg/all,PR #1864 pagination returned 250 of 5095 commits.,2026-07-28T18:23:54.534778+00:00
+Appel420/Sovereignty-AI-Gate,"git clone --bare --filter=blob:none --no-tags failed: remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/Appel420/Sovereignty-AI-Gate.git/'
+",2026-07-28T18:26:02.264879+00:00
+DevOpsMadDog/Fixops,PR #249 pagination returned 250 of 2416 commits.,2026-07-29T01:44:51.292821+00:00
+MK2112/guardian-sync,"git clone --bare --filter=blob:none --no-tags failed: remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/MK2112/guardian-sync.git/'
+",2026-07-29T13:57:07.190382+00:00
+NJc-24/ustc-quiks-pq-pki-simulator,"git clone --bare --filter=blob:none --no-tags failed: remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/NJc-24/ustc-quiks-pq-pki-simulator.git/'
+",2026-07-29T14:12:17.247421+00:00
+ACGSpgp/enhanced-agent-bus,"git clone --bare --filter=blob:none --no-tags failed: remote: Repository not found.
+fatal: repository 'https://github.com/ACGSpgp/enhanced-agent-bus.git/' not found
+",2026-07-29T14:51:25.993746+00:00
+Appel420/Sovereignty-AI-Gate,"git clone --bare --filter=blob:none --no-tags failed: remote: Repository not found.
+fatal: repository 'https://github.com/Appel420/Sovereignty-AI-Gate.git/' not found
+",2026-07-29T14:51:57.604361+00:00
+MK2112/guardian-sync,"git clone --bare --filter=blob:none --no-tags failed: remote: Repository not found.
+fatal: repository 'https://github.com/MK2112/guardian-sync.git/' not found
+",2026-07-29T14:52:18.152689+00:00
+NJc-24/ustc-quiks-pq-pki-simulator,"git clone --bare --filter=blob:none --no-tags failed: remote: Repository not found.
+fatal: repository 'https://github.com/NJc-24/ustc-quiks-pq-pki-simulator.git/' not found
+",2026-07-29T14:52:27.444952+00:00
+orcadevstack/smp-civic,"git clone --bare --filter=blob:none --no-tags failed: remote: Repository not found.
+fatal: repository 'https://github.com/orcadevstack/smp-civic.git/' not found
+",2026-07-29T15:07:24.304810+00:00
+Qiskit/documentation,PR #4640 pagination returned 250 of 286 commits.,2026-07-29T15:19:01.262079+00:00
+siemens/cmp-test-suite,PR #12 pagination returned 250 of 404 commits.,2026-07-29T15:34:30.971174+00:00
+SWORDIntel/SPECTRA,PR #51 pagination returned 250 of 304 commits.,2026-07-29T15:39:50.435470+00:00
+tenondvpn/shardora,PR #80 pagination returned 250 of 1896 commits.,2026-07-29T16:25:07.470237+00:00

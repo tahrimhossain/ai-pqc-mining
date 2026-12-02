@@ -1,0 +1,1710 @@
+repository,commit_sha,pr_number,evidence_role,inside_study_window,evidence_context,context_hash,match_start,match_end,agent,agent_scope,evidence_type,evidence_class,evidence_value,marker_status,source_channel,rule_version
+0pensrcerer/quantum-computing-course,,1.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-quantum-computing-course,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,28.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-high-priority-bug-in-dashboard.tsx,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,28.0,pr_envelope,,"...handling (which sets `severity: 'warning'`) with the component's TypeScript types. 
+
+### Testing
+
+- No automated tests or CI runs were executed for this follow-up change.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_69621c9d787083249c9a63d29111893e)",6b1897713b3af5197c3558781a4e8641f41b83cfcfe386741dde0339bd069d61,733,757,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,27.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-build-error-for-dashboard.md,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,27.0,pr_envelope,,"...e/static/img/overview.png` unchanged.
+- Commit message: `docs(architecture): fix dashboard image link`.
+
+### Testing
+- No automated tests were run as part of this change.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a71c567ec832498f133ec46e3a056)",5cf63d94d799068f14aa16cb953e2e06844ad74af988b1470cdb2fefce59ded4,644,668,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,26.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-docusaurus-build-errors,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,26.0,pr_envelope,,"...three modified files: `docusaurus.config.ts`, `sidebars.ts`, and `static/img/dashboard/overview.png`.  
+- All automated checks above succeeded (build + image validation).
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a6366b5748324922130c3ddc3e94b)",a31774a31c3704625c080bc340fa402b42f62622c67bb556a7bcfab79a26bc64,1795,1819,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,25.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/update-sidebars-and-config-for-docs-alignment,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,25.0,pr_envelope,,"...ew.png` (`unsupported file type: undefined`). 
+- Noted that `npm run typecheck` script is not present in the project (reported as missing), so `npx tsc` was used instead.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a602e87188324830cc7ad7de543af)",26858b8f372ee20f79bb68bc57aacf9d77cf31c9b2327d218047b6b9b8092bed,2139,2163,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,24.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/analyze-current-dashboard-pain-points,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,24.0,pr_envelope,,"... generation succeeded).
+- Unit tests added (`vitest` + `@testing-library/react`) were included in the repo but `npm run test` / `vitest` was not executed in this rollout.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a4fdd8ac48324901409678705989c)",e4e84ab01752f59b20046ce69bd6f7106e92d234eac52bdda5d63c95d3b032ca,2285,2309,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,23.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/migrate-files-from-dashboard/files11,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,23.0,pr_envelope,,"...ash (`TargetClosedError` / SIGSEGV) in the environment. 
+- Type checking and production build steps (`npm run typecheck` / `npm run build`) were not executed in this run.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a4cf44e508324afec2c9ec9052b25)",1c0800243c14f3625bced1bff21b3dd80c05bad7badbec154e7f1e9e88f44c24,2003,2027,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,22.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/automate-dashboard-screenshot-and-document-updates,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,22.0,pr_envelope,,"...reported a valid PNG `1440x900` image and printed image metadata.
+- Verified Git LFS tracking with `git lfs ls-files` which lists the new PNG assets as LFS-tracked files.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a405126e8832485f25088960b3cf5)",465dc1fa38d6d9f1ea792d38366f6339f0aa8b196702c31ddb32afe717160673,1926,1950,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,21.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-test_module_manager_additional.py-imports,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,21.0,pr_envelope,,"...s part of this change (not requested). 
+- The change is limited to test fixture setup/teardown and should be covered by the existing test suite when run locally or in CI.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a32a59c348324af9bbf04a822d63b)",5423aca2c6e3c9061b3eca100967bbbe5447fc6ad673741aafccc4482015e746,1036,1060,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,20.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/generate-real-tests-achieving-98%-coverage,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,20.0,pr_envelope,,"... `cryptography` dependency, the dependency was installed and the test run was retried successfully.
+- No other automated test suites were executed as part of this change.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a2ee58a248324b1c4d0ae410b026b)",7ae0ddd13caa65126fb4e04c69f7f4d0115fc286b5674957b07781bbed836cf4,1497,1521,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,19.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/analyze-repository-for-test-coverage-94722s,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,19.0,pr_envelope,,"...and `core/module_manager.py` functionality and validated expected behaviors (all passed).
+- The test command used was `pytest tests --cov=core --cov-report=term-missing`.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a2c25dee0832487be973484de5532)",fadee7b5257342879159c04abcba899be4ed47b8602ef5c3263dc29003627765,1574,1598,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,18.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/analyze-repository-for-test-coverage,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,18.0,pr_envelope,,"...er.py`, and `session_manager.py`.
+- Installed `pytest-cov` and `cryptography` to satisfy testing and reporting requirements and the test run succeeded after installation.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a2c25dee0832487be973484de5532)",e987fa1550c94e8fc06fb7ce9a5130fa04ca4633ff2c3b62748deca42e2bc937,1553,1577,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,17.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-timeout-handling-in-api-requests,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,17.0,pr_envelope,,"...ny` was used to choose the optimal implementation path, and the fallback path is covered by the tests. 
+- No other automated test suites were executed as part of this PR.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a24b923c483249dacb43999caee04)",31a259f6e73d0a1fc4abef9a87c21e1dd84613e52a53588ad53770bf59c47607,1948,1972,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,16.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/add-frontend-runner-and-documentation-for-dashboard,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,16.0,pr_envelope,,"...ckend/requirements-dev.txt`, `python dashboard/backend/api.py`, `cd dashboard/frontend && npm install && npm run dev`, and `npx playwright install && npm run screenshot`.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a23dd8d848324b304bdbd713b3816)",59242a7273d42b3a6505931eeb5f5554c0ac6bb906bc0c0f72762418e55025b4,2192,2216,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,15.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/assess-existing-dashboard-status,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,15.0,pr_envelope,,"...kend routes.  
+- The changes are idempotent and configurable via environment variables: `DASHBOARD_C2_BASE_URL`, `DASHBOARD_ALLOW_ORIGINS`, and `DASHBOARD_C2_VERIFY_SSL`.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695a1ec4fb0c8324b22d14fab2193017)",a4db08333d121256c284eec19af230e78c8a904b6819ef44a0a90cc3716229ef,2301,2325,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,14.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/close-gaps-identified-in-repo,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,14.0,pr_envelope,,"...lp` (success) and exercised `bash deploy_lab.sh --validate-only` which ran validation and failed expectedly in this non-lab environment due to missing lab paths/services.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_6959a66726dc8324a39fd2324ebfdbb9)",9283511bb2bc0b21e0b6dfa6cd4c14c76b6226e59f1f6139c98637161af7e6bd,1906,1930,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,13.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/create-prioritized-documentation-fix-list,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,13.0,pr_envelope,,"...ecuted because this is a documentation-only change. 
+- Presence and content of `DOCS_FIXLIST_PRIORITIZED.md` were created from the audit and verified in the working tree.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_69599f3160408324808eea7c902614b3)",113df010aeefa4f3cad71e21a579ebd4be6654bc333a89028284e34712ebb046,1509,1533,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,12.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/audit-documentation-against-codebase,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,12.0,pr_envelope,,"...E_AUDIT_REPORT.md` without modifying existing code or documentation files. 
+
+### Testing
+- No automated tests were run because this is a documentation/report-only change.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695999d59130832494be5fe49d7d66e7)",821416d428bc2544277000a03dcbc9aa7f54a400c7ebdf09ba0dcac9b49efacb,1390,1414,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,11.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/consolidate-duplicate-implementations,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,11.0,pr_envelope,,"...docs-site/new/` content remaining and updated doc references to canonical files. 
+- Created small, focused commits documenting the consolidation and refactors for review.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_695976b7630483249072ab8b1a32a95f)",e734d51d6407f2287b3da17bcf5762271eaa945e1f223a7a0dc65d681c042635,2114,2138,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,10.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/refactor-new/-directory-into-existing-structure,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,10.0,pr_envelope,,"...ype f` → `find: 'docs-site/new': No such file or directory`. 
+- Verified no remaining references: `rg -n ""docs-site/new/"" .` → no matches (no obsolete references remain).
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_69596c6232588324b1ad5ce09d4c6193)",7daf8a1336c409209883b1a09d9b4b96d48210004bf08cb4ec5575431122d12b,2103,2127,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,9.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/refactor-repo-to-empty-new/-directory,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,9.0,pr_envelope,,"...ceeded with no syntax errors.
+- Performed repository consistency checks and updated docs references with ripgrep and replacements; ensured no remaining `new/` references.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_6959533a9d2c8324b919ff0e074a2d86)",cae9fa7d2334b475f12cfdfae05d9d08907144c6c7dd7eef25b9fbf548911a8c,2419,2443,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,8.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/eliminate-mdx-jsx-parse-triggers-globally,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,8.0,pr_envelope,,"... `build` output without MDX compilation errors.
+- Confirmed the original MDX parse error location in the hash-cracking extended tutorial is resolved by the content edits.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_6959270261c88324a149a0b975229efa)",1627ec37783f80a578db62d7f965089fdae498c2a99764829b4f8476e39c9388,1359,1383,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,7.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-docusaurus-build-for-docs-site,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,7.0,pr_envelope,,"... environment.
+- Removed `docs-site/node_modules` and retried the build steps, but the process remains blocked by the registry access error rather than by doc/link issues.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_69591c4ef5288324ae234424e74f2f0e)",19b2217d3ad78221cbc1184f8f3a3d50d22e747fe869959e54fb39277923c0d4,2267,2291,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,6.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/update-and-consolidate-docusaurus-wiki,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,6.0,pr_envelope,,"...faq`).
+- Confirmed that files under `docs-site/docs/red-team/**` and `docs-site/docs/purple-team/**` were not changed in content or frontmatter per the repo safety rules.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_6958ebe654748324bcf70d601200a126)",680f1b6ebb0807ec0fb950da723ed8ef99322541147bd058861d4ccdc0370b03,2191,2215,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,5.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/migrate-markdown-files-to-docusaurus,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,5.0,pr_envelope,,"...s and non-git-tracked update dates). 
+- All automated build steps described above were executed locally in the rollout and completed (final `docusaurus build` succeeded).
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_69580c8f00508324a71aee336bd5cc44)",44dc0267d96bc757ab117c8458c6308273cbc9ff533ca765b43120c60515a760,1721,1745,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,4.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-navbar-links-to-root-after-slug-change,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,4.0,pr_envelope,,"... Committed the change with message `fix(docs): update navbar intro link after moving intro to site root`.
+
+### Testing
+- No automated tests were run on the modified code.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_6957a8eff72c832491c978d9f9129282)",cb677e8066b5399fc22a0791d33e2f58f125065216ffd67a72c3391af68cd6da,817,841,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,3.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-broken-links-in-docusaurus-build,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,3.0,pr_envelope,,"...o the site root (slug /)`.
+- No other files or configuration changes were made in this PR.
+
+### Testing
+- No automated tests or CI builds were run as part of this change.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_6957a7185f208324855489b08288b964)",419a5ac30a5d5959c91eefcaa43e128c2fccdf3abef4a3db2a9ccf0aee2591fa,918,942,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,2.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-docusaurus-build-error-in-sidebar,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,2.0,pr_envelope,,"...other automated tests were run; the build-step failure indicates the sidebar and config changes are correct but the local `npm ci` step cannot proceed without a lockfile.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_6957a46e6de483249b7e43d8ad4bfe36)",335fec7a31531b11deb675495977acc4c3d403cb966c317adfecbcd357a47223,1251,1275,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,1.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/create-docusaurus-documentation-site-with-github-pages,verified,pr,2026-07-23.r5
+161sam/pentest-lab-blue-red-team-training,,1.0,pr_envelope,,"...).  
+- Docusaurus is configured with `onBrokenLinks: 'throw'`, so the CI build will automatically fail on broken links if present (link-check enforcement: enabled in CI).
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_69579f9526f88324898f090f8b5c5230)",a8c74d65ea6bd5b855242575fc885212d8a1c1a8cf9c5203f9ec29ef6c6557bf,1941,1965,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+AAH20/Aegis_Q_Cognitive,13c21c943d7140ac4f65ecf1e10bea389e70c93e,,focal_commit,1.0,"...-STAR + NSM-10 PDF via WeasyPrint, tiered watermark via
+AQC_API_LICENSE_KEYS. Add [api] optional deps, aqc-api entrypoint, httpx for
+tests. Include report_pdf module (CLI dependency) and unit tests.
+
+Co-authored-by: Cursor <cursoragent@cursor.com>",0bc8ff1992153a2508593f810bc15bb63ed9f296581fde68dadd7ddac0886436,358,380,Cursor,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Cursor,provisional,commit,2026-07-23.r5
+AAH20/Aegis_Q_Cognitive,2277dda18ff1298580a7206e3ece888eef0d0bd6,,focal_commit,1.0,"...mpliance-check on push/PR; optional AQC_CI_REMEDIATION_CONTACT
+- Heuristic scan: bio-context Python + classical asymmetric without PQC hint
+- Console script aqc-ci-audit; README CI section and tests
+
+Co-authored-by: Cursor <cursoragent@cursor.com>",d2c55dd28dc482b74822f4c73d4aa92874a16625285629ce732dc117269e2d32,284,306,Cursor,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Cursor,provisional,commit,2026-07-23.r5
+AAH20/Aegis_Q_Cognitive,fb3f25b19af320c33da1b7bb521ff16927288684,,focal_commit,1.0,"...dency
+- HNDLAnalyzer and scan_assets consume KB; RL env cardiac threshold from KB
+- Simulated aqc update-knowledge-base; Colab-oriented investor notebook
+- README + gitignore for local sync manifest
+
+Co-authored-by: Cursor <cursoragent@cursor.com>",9a8d7bb5ba145eb8e448c205ffd75aa9d1e196834e196e38e4ecb19361b99306,408,430,Cursor,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Cursor,provisional,commit,2026-07-23.r5
+AAH20/Aegis_Q_Cognitive,effbcd3d0613f5eeb55440861cc15af566957eb6,,focal_commit,1.0,"docs: add fundraising brief and README link
+
+Calibrated threat-briefing capital outline with compliance disclaimers;
+links from README for discoverability.
+
+Co-authored-by: Cursor <cursoragent@cursor.com>",73454ed734d59658487c1afe83ca71b8137ba0c3c28c8ccad905c3950d4fc55c,157,179,Cursor,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Cursor,provisional,commit,2026-07-23.r5
+AAH20/Aegis_Q_Cognitive,6d740df75cc780b56b5a75d1198ef08675f48bd0,,focal_commit,1.0,"...ymnasium JADC2BioEnv, tabular Q RecursiveInterrogator, Rich War Room UI
+- Optional [agi] extra (gymnasium, numpy); README and requirements notes
+- Harden oqs import for broken liboqs-python installs
+
+Co-authored-by: Cursor <cursoragent@cursor.com>",0cceefd40b5f107147c4b4f1635d59d901bdf23adda6ea9ce2739df7a1ea06fe,281,303,Cursor,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Cursor,provisional,commit,2026-07-23.r5
+AAH20/Aegis_Q_Cognitive,bb38892927db7ec03b6590be721d0c586a4fb22a,,focal_commit,1.0,"...brid ML-KEM tunnel and Paillier brain-print demo
+
+Add liboqs-backed ML-KEM-768 + X25519 handshake with ML-DSA-65 transcript
+signing, Paillier homomorphic analytics CLI, phase-2 tests, and README v2.
+
+Co-authored-by: Cursor <cursoragent@cursor.com>",be7a849a2ff99aa22fe2f2ef5e414cf5e5a48c3bd99a21a9877bac4c41294fd3,217,239,Cursor,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Cursor,provisional,commit,2026-07-23.r5
+AAH20/Aegis_Q_Cognitive,4f1f157b65f73cb8de3734773deddb88dd3f42d4,,focal_commit,1.0,"feat(compliance): FDA e-STAR and NSM-10 pack from CBOM
+
+Generate Markdown addendum and DoD PQC transition roadmap; wire
+generate-fda-compliance and full-audit --with-compliance.
+
+Co-authored-by: Cursor <cursoragent@cursor.com>",0a1115efc282cbda45301e54f938db2629b796471da8a63a65f9714eae4c6d9a,179,201,Cursor,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Cursor,provisional,commit,2026-07-23.r5
+AAH20/Aegis_Q_Cognitive,f4e50a18042b194b18482e1d3ae50e4eebdf6da3,,focal_commit,1.0,"...core): CBOM, HNDL, and JADC2 segmentation audit CLI
+
+Add CycloneDX CBOM generation, Soul Catcher / HNDL stream analysis, and
+Identity-First quantum-safe microsegmentation policy output with Rich UI.
+
+Co-authored-by: Cursor <cursoragent@cursor.com>",d153871f7f81aae3d897425cd8f0fb718a21c03bfda75e3a1f659e934a02e651,205,227,Cursor,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Cursor,provisional,commit,2026-07-23.r5
+abraxis717/Ouroboros,f8b2c115cdb5073427f004325ba2a2d5ef563a40,,focal_commit,1.0,"...(#156)
+
+* Initial plan
+
+* docs: add README folder with Linux, macOS, Lima, ECS, and Terminal guides
+
+Co-authored-by: janschulzik-cmyk <243705586+janschulzik-cmyk@users.noreply.github.com>
+
+---------
+
+Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>
+Co-authored-by: janschulzik-cmyk <243705586+janschulzik-cmyk@users.noreply.github.com>",e1372e621a1f163ec42dbed0b7ddb4a22f65320785f80e2c909bd77e73727def,287,344,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot,provisional,commit,2026-07-23.r5
+abraxis717/Ouroboros,f8a9106d1697949ca338d432a83895f3c9849349,,focal_commit,1.0,"...ply.github.com>
+
+* Add daemon chat persistence and create os/eden_forge.py with session persistence
+
+Co-authored-by: janschulzik-cmyk <243705586+janschulzik-cmyk@users.noreply.github.com>
+
+---------
+
+Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>
+Co-authored-by: janschulzik-cmyk <243705586+janschulzik-cmyk@users.noreply.github.com>",aecee993acadae8f46d90be3d0f5b56091b4bd0921bb9fa4fe1e74a8ac77977c,507,564,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot,provisional,commit,2026-07-23.r5
+abraxis717/Ouroboros,,7.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/update-files-under-must-be-tested,verified,pr,2026-07-23.r5
+abraxis717/Ouroboros,,3.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-magnetar-elastic-coherence-engine,verified,pr,2026-07-23.r5
+abraxis717/Ouroboros,,3.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+abraxis717/Ouroboros,,2.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-task-scheduler-to-ouroboros,verified,pr,2026-07-23.r5
+abraxis717/Ouroboros,,2.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+abraxis717/Ouroboros,,1.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/copy-aiospandora-ouroboros-files,verified,pr,2026-07-23.r5
+abraxis717/Ouroboros,,1.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+Abs449/SecureEV-OTA,1d65edcef18f763be33ea80650f64dcd1adf1944,,focal_commit,1.0,"...cryption.py)
+- Update client ECU with improved error handling
+- Fix server endpoints and DoS protection integration
+- Update test suite for new security module structure
+- Clean up __pycache__ files
+
+Co-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>",b85c8266c4d1f32b71f81fa2e80e0cec17e931d6dcab2be2503f192088b0db57,475,497,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,db5e422938f8ba9037c25b57a3e3cc620ddebf4e,,focal_commit,1.0,"...-m pytest tests/test_llm_adapters_cost_models_coverage.py::TestBudgetLimitRecordUsage -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check tests/test_llm_adapters_cost_models_coverage.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",d717ef6bc84f1c1c642ce7af2f52a2a1ca8bf8c1d99633398a239019fa546ce5,852,894,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,300972bc274a10b9c379116720c1816c9a4cefed,24.0,pr_sibling_commit,1.0,"...-m pytest tests/test_llm_adapters_cost_models_coverage.py::TestBudgetLimitRecordUsage -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check tests/test_llm_adapters_cost_models_coverage.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",d717ef6bc84f1c1c642ce7af2f52a2a1ca8bf8c1d99633398a239019fa546ce5,846,888,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,300972bc274a10b9c379116720c1816c9a4cefed,,focal_commit,1.0,"...-m pytest tests/test_llm_adapters_cost_models_coverage.py::TestBudgetLimitRecordUsage -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check tests/test_llm_adapters_cost_models_coverage.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",d717ef6bc84f1c1c642ce7af2f52a2a1ca8bf8c1d99633398a239019fa546ce5,846,888,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,73d4643a18c520baf7eba62ad487c91f513959e3,,focal_commit,1.0,"...ional integration modules.
+
+Confidence: high
+
+Scope-risk: narrow
+
+Tested: python -m pytest tests/test_init_coverage.py -q --import-mode=importlib --tb=short -x
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",bae1b6bfb24c8cddafb96e43d116fefebd3532e1bf8dd52f655ae7284db645ee,590,632,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,040da96f77c1584a83f07401914bdd8436a226ca,23.0,pr_sibling_commit,1.0,"...ional integration modules.
+
+Confidence: high
+
+Scope-risk: narrow
+
+Tested: python -m pytest tests/test_init_coverage.py -q --import-mode=importlib --tb=short -x
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",bae1b6bfb24c8cddafb96e43d116fefebd3532e1bf8dd52f655ae7284db645ee,584,626,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,040da96f77c1584a83f07401914bdd8436a226ca,,focal_commit,1.0,"...ional integration modules.
+
+Confidence: high
+
+Scope-risk: narrow
+
+Tested: python -m pytest tests/test_init_coverage.py -q --import-mode=importlib --tb=short -x
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",bae1b6bfb24c8cddafb96e43d116fefebd3532e1bf8dd52f655ae7284db645ee,584,626,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,a9b30c66490158ec00a3bec764fde4828cdcca51,,focal_commit,1.0,"...sk: narrow
+
+Tested: python -m pytest tests/test_circuit_breaker_clients.py -q --import-mode=importlib --tb=short -x
+
+Tested: uv run ruff check circuit_breaker/__init__.py circuit_breaker/registry.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",db1fd8e2322d47f74e94798f269f09a7775a850593f7a228d365df75131a58fe,887,929,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,3e41f2207d9d781ec6c6ac22f3008e8c41a59e6f,22.0,pr_sibling_commit,1.0,"...sk: narrow
+
+Tested: python -m pytest tests/test_circuit_breaker_clients.py -q --import-mode=importlib --tb=short -x
+
+Tested: uv run ruff check circuit_breaker/__init__.py circuit_breaker/registry.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",db1fd8e2322d47f74e94798f269f09a7775a850593f7a228d365df75131a58fe,881,923,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,3e41f2207d9d781ec6c6ac22f3008e8c41a59e6f,,focal_commit,1.0,"...sk: narrow
+
+Tested: python -m pytest tests/test_circuit_breaker_clients.py -q --import-mode=importlib --tb=short -x
+
+Tested: uv run ruff check circuit_breaker/__init__.py circuit_breaker/registry.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",db1fd8e2322d47f74e94798f269f09a7775a850593f7a228d365df75131a58fe,881,923,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4c805d332d82da4161d062d9d200dc6a5312ed8c,,focal_commit,1.0,"...b --tb=short
+
+Tested: python -m pytest tests/test_cb_factory_coverage.py::TestGetOPAClient::test_returns_cached_singleton -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* Guard package alias registration by namespace availability
+
+The package alias identity fix must not register packages.enhanced_agent_bus in the standalone enhanced-agent-...",a767fa0fa93ad05bc37cc93945279855f580195128e0a8a938f77ff27eff7455,1026,1068,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,e44b00cc1cdfc224a099c1da0cb7f95d9a41a1bd,21.0,pr_sibling_commit,1.0,"...b --tb=short
+
+Tested: python -m pytest tests/test_cb_factory_coverage.py::TestGetOPAClient::test_returns_cached_singleton -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",f9d20872b3bba5e757f12ce9ebc79e767754e24f082a759450817fb42d4946df,961,1003,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,aced7e357aab92cd02d2e2cd77bc5a6963bd84f5,21.0,pr_sibling_commit,1.0,"...it_coverage.py::TestSysModulesAliasing tests/test_cb_factory_coverage.py::TestGetOPAClient::test_returns_cached_singleton -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",6d86ee7085df7d3391bab124c8da4c4e874466473be6c5eb55f8a7d528d72c93,764,806,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,23b08627ebe7680488b58bdcb278040c3a9f58af,21.0,pr_sibling_commit,1.0,"...it_coverage.py::TestSysModulesAliasing tests/test_cb_factory_coverage.py::TestGetOPAClient::test_returns_cached_singleton -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",6d86ee7085df7d3391bab124c8da4c4e874466473be6c5eb55f8a7d528d72c93,746,788,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,23b08627ebe7680488b58bdcb278040c3a9f58af,,focal_commit,1.0,"...it_coverage.py::TestSysModulesAliasing tests/test_cb_factory_coverage.py::TestGetOPAClient::test_returns_cached_singleton -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",6d86ee7085df7d3391bab124c8da4c4e874466473be6c5eb55f8a7d528d72c93,746,788,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,aced7e357aab92cd02d2e2cd77bc5a6963bd84f5,,focal_commit,1.0,"...it_coverage.py::TestSysModulesAliasing tests/test_cb_factory_coverage.py::TestGetOPAClient::test_returns_cached_singleton -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",6d86ee7085df7d3391bab124c8da4c4e874466473be6c5eb55f8a7d528d72c93,764,806,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,e44b00cc1cdfc224a099c1da0cb7f95d9a41a1bd,,focal_commit,1.0,"...b --tb=short
+
+Tested: python -m pytest tests/test_cb_factory_coverage.py::TestGetOPAClient::test_returns_cached_singleton -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check __init__.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",f9d20872b3bba5e757f12ce9ebc79e767754e24f082a759450817fb42d4946df,961,1003,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,f1ca607a528048e58378a2e982f5017d86502211,,focal_commit,1.0,"...isk: narrow
+
+Tested: python -m pytest tests/test_impact_scorer_comprehensive.py::TestProfilingAPI -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check deliberation_layer/impact_scorer.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",dac543867e989dfaf66554ce5a7e26d8a4743f5ad300fa4b67522a099abeb13f,789,831,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,0317e713887dcf7f5f5792a7fabe7b79029eb7b0,20.0,pr_sibling_commit,1.0,"...isk: narrow
+
+Tested: python -m pytest tests/test_impact_scorer_comprehensive.py::TestProfilingAPI -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check deliberation_layer/impact_scorer.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",dac543867e989dfaf66554ce5a7e26d8a4743f5ad300fa4b67522a099abeb13f,783,825,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,0317e713887dcf7f5f5792a7fabe7b79029eb7b0,,focal_commit,1.0,"...isk: narrow
+
+Tested: python -m pytest tests/test_impact_scorer_comprehensive.py::TestProfilingAPI -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check deliberation_layer/impact_scorer.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",dac543867e989dfaf66554ce5a7e26d8a4743f5ad300fa4b67522a099abeb13f,783,825,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c311384df1c80acb0170e008b6dbca62571316da,,focal_commit,1.0,"...ilable tests/test_impact_scorer_comprehensive.py::TestProfilingAPI::test_reset_profiling_no_error -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check deliberation_layer/impact_scorer.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",a8c2c6e0eee5ae4633ba60e719facaa513210bcaf8d888e89046960b905a6c29,1056,1098,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,6a6eae47c7bcd2982789d051a9cbab0a7a52932a,19.0,pr_sibling_commit,1.0,"...ilable tests/test_impact_scorer_comprehensive.py::TestProfilingAPI::test_reset_profiling_no_error -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check deliberation_layer/impact_scorer.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",a8c2c6e0eee5ae4633ba60e719facaa513210bcaf8d888e89046960b905a6c29,1050,1092,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,6a6eae47c7bcd2982789d051a9cbab0a7a52932a,,focal_commit,1.0,"...ilable tests/test_impact_scorer_comprehensive.py::TestProfilingAPI::test_reset_profiling_no_error -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check deliberation_layer/impact_scorer.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",a8c2c6e0eee5ae4633ba60e719facaa513210bcaf8d888e89046960b905a6c29,1050,1092,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8c9496fdb2169a0ad41d123e3d59f22a9d7216ab,,focal_commit,1.0,"...gh
+
+Scope-risk: narrow
+
+Tested: python -m pytest tests/test_cb_factory_coverage.py -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check tests/conftest.py tests/fixtures/module_aliases.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",3716d5daae73de4dc58b03470b79e453757fe0a3b52a3c1c6dcf0429e08225d6,905,947,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,080898e56dc6c7459ef8e33029ba5d69ec5d8f35,18.0,pr_sibling_commit,1.0,"...gh
+
+Scope-risk: narrow
+
+Tested: python -m pytest tests/test_cb_factory_coverage.py -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check tests/conftest.py tests/fixtures/module_aliases.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",3716d5daae73de4dc58b03470b79e453757fe0a3b52a3c1c6dcf0429e08225d6,899,941,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,080898e56dc6c7459ef8e33029ba5d69ec5d8f35,,focal_commit,1.0,"...gh
+
+Scope-risk: narrow
+
+Tested: python -m pytest tests/test_cb_factory_coverage.py -q --import-mode=importlib --tb=short
+
+Tested: uv run ruff check tests/conftest.py tests/fixtures/module_aliases.py
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",3716d5daae73de4dc58b03470b79e453757fe0a3b52a3c1c6dcf0429e08225d6,899,941,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,44ce65681ef182c971d1417b1c0d62b0a7f717ee,,focal_commit,1.0,"...ng now requires the optional transformers stack before enabling, and optimized batch scoring is skipped when explicit contexts are supplied.\n\nTested: ACGSpgp/enhanced-agent-bus PR #17 CI passed.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",439350796642492805132862ce0d4332281c35dca967f77e0d61597873443cb4,264,306,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,af3aad354bbb4440c9864828412ef1a5825fc27d,17.0,pr_sibling_commit,1.0,... -m pytest tests/test_batch_inference.py::TestONNXSessionLazyLoading::test_onnx_enabled_flag_depends_on_availability -q --import-mode=importlib; uv run ruff check deliberation_layer/impact_scorer.py\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,a0fe5e0e2ccb0b23190d4a23c2534bb68d344ac7076bdff35697a082c8b45f49,1031,1073,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,af3aad354bbb4440c9864828412ef1a5825fc27d,,focal_commit,1.0,... -m pytest tests/test_batch_inference.py::TestONNXSessionLazyLoading::test_onnx_enabled_flag_depends_on_availability -q --import-mode=importlib; uv run ruff check deliberation_layer/impact_scorer.py\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,a0fe5e0e2ccb0b23190d4a23c2534bb68d344ac7076bdff35697a082c8b45f49,1031,1073,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,3542d303d1af93fc69b46d64eef6d09e1bc92228,,focal_commit,1.0,...tion now validates torch softmax output and falls back to deterministic local softmax when optional torch integration is mocked or degraded.\n\nTested: ACGSpgp/enhanced-agent-bus PR #16 CI passed.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,bdb6c40e94bfd63a60e2a02808c36f764f1248bd415928d21ebead35e8ab062f,265,307,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,163682027d20f94295662b1e379852d8f9f2b457,16.0,pr_sibling_commit,1.0,...py tests/coverage/test_bus_cov_batch27c.py::TestApplyMhcStability::test_applies_softmax_normalization -q --import-mode=importlib -x --tb=short; uv run ruff check adaptive_governance/impact_scorer.py\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,6195954c5e27b7dda44a5cd3f3974e3e5b7dd199c4ab72f337db9db3a076220c,808,850,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,163682027d20f94295662b1e379852d8f9f2b457,,focal_commit,1.0,...py tests/coverage/test_bus_cov_batch27c.py::TestApplyMhcStability::test_applies_softmax_normalization -q --import-mode=importlib -x --tb=short; uv run ruff check adaptive_governance/impact_scorer.py\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,6195954c5e27b7dda44a5cd3f3974e3e5b7dd199c4ab72f337db9db3a076220c,808,850,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,52fd6c94037a887c21a82f68bfe25b42a85fd420,,focal_commit,1.0,"...ization fails
+
+The GPU benchmark now falls back to mock profiling when scorer construction fails, matching the existing missing-scorer path.\n\nTested: ACGSpgp/enhanced-agent-bus PR #15 CI passed.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",db01ef0c2bdaf7acf18c5f2504e17f6c02bd0037e55455cbd541d6c9250f8517,242,284,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,02ea91b8f8296bd734ecae5073db5d3955ee503c,15.0,pr_sibling_commit,1.0,...rrow\nTested: python -m pytest tests/coverage/test_bus_cov_batch22e.py::TestGPUBenchmark::test_run_scorer_init_fails -q --import-mode=importlib; uv run ruff check profiling/benchmark_gpu_decision.py\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,8f1a9065b01640d91993c148eb31b806e991f87e3b0927b7f3eca5fa6de41eba,736,778,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,02ea91b8f8296bd734ecae5073db5d3955ee503c,,focal_commit,1.0,...rrow\nTested: python -m pytest tests/coverage/test_bus_cov_batch22e.py::TestGPUBenchmark::test_run_scorer_init_fails -q --import-mode=importlib; uv run ruff check profiling/benchmark_gpu_decision.py\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,8f1a9065b01640d91993c148eb31b806e991f87e3b0927b7f3eca5fa6de41eba,736,778,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,f360f8e3b1e2cc19eeba97f2d37019c505725399,,focal_commit,1.0,"...atch seam
+
+The API app again exposes PostgresWorkflowRepository for compatibility patch callers while preserving workflow fallback behavior.\n\nTested: ACGSpgp/enhanced-agent-bus PR #14 CI passed.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",5cc6e1ae687ed4e37d13387563c828113f875024ca8fa97c2b4705bd779bdabd,237,279,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,9e99d359786ace0979f3f5801232ac3a07180ace,14.0,pr_sibling_commit,1.0,..._error_non_dev tests/coverage/test_bus_cov_batch19d.py::TestInitializeWorkflowComponents::test_falls_back_to_in_memory_on_import_error_in_dev -q --import-mode=importlib; uv run ruff check api/app.py\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,ad2387cf8906cf5a6f82ed822a63acc25e71f0c45e4ad22d790172e44c90a38b,953,995,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,9e99d359786ace0979f3f5801232ac3a07180ace,,focal_commit,1.0,..._error_non_dev tests/coverage/test_bus_cov_batch19d.py::TestInitializeWorkflowComponents::test_falls_back_to_in_memory_on_import_error_in_dev -q --import-mode=importlib; uv run ruff check api/app.py\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,ad2387cf8906cf5a6f82ed822a63acc25e71f0c45e4ad22d790172e44c90a38b,953,995,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,5c80e2cececc7a7838789b7e7bd9fba16e3caa9a,,focal_commit,1.0,...p again exposes BatchMessageProcessor for compatibility patch callers while preserving the load-bearing MessageProcessor-first import order.\n\nTested: ACGSpgp/enhanced-agent-bus PR #13 CI passed.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,e06153a77881db989ff283be347004fff19b72bd91243efc82ad772dbba59bc6,254,296,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,dff9e7e8b85452ebc1883341d21af580633162b5,13.0,pr_sibling_commit,1.0,...bus_cov_batch19d.py::TestInitializeBatchProcessorState::test_success tests/coverage/test_bus_cov_batch19d.py::TestInitializeBatchProcessorState::test_returns_none_on_error -q --import-mode=importlib\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,75228fcd2cecb603328845e56a4d3042111357b4bcc4bf1d7520346843c2b309,776,818,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,dff9e7e8b85452ebc1883341d21af580633162b5,,focal_commit,1.0,...bus_cov_batch19d.py::TestInitializeBatchProcessorState::test_success tests/coverage/test_bus_cov_batch19d.py::TestInitializeBatchProcessorState::test_returns_none_on_error -q --import-mode=importlib\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,75228fcd2cecb603328845e56a4d3042111357b4bcc4bf1d7520346843c2b309,776,818,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,69d937026c78a626a4693bfe6f7fb1419873dca6,,focal_commit,1.0,"...er lazily exports AdaptiveGovernanceEngine, so deferred annotations keep test collection from requiring that optional export at import time.\n\nTested: ACGSpgp/enhanced-agent-bus PR #12 CI passed.\n\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",bad43b7444b8fd53eaba55c0373d8f0f5e8823821a4cfa59b1138f604f05fa46,280,322,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,55cc66163a5e09be80774a13954b5371603ce61e,12.0,pr_sibling_commit,1.0,..._governance/__init__.py; uv run python import enhanced_agent_bus.adaptive_governance; parent-style enhanced-agent-bus pytest advanced past import collection to unrelated TensorRT ONNX local failure.\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,762cddf2c65f08b1b4efe6e48e22a3f583f5a4952bb4d32615755e3fb6646037,749,791,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,55cc66163a5e09be80774a13954b5371603ce61e,,focal_commit,1.0,..._governance/__init__.py; uv run python import enhanced_agent_bus.adaptive_governance; parent-style enhanced-agent-bus pytest advanced past import collection to unrelated TensorRT ONNX local failure.\nCo-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>,762cddf2c65f08b1b4efe6e48e22a3f583f5a4952bb4d32615755e3fb6646037,749,791,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c6976a02beb5c7efb89fde55188a7fe4f122b0ba,,focal_commit,1.0,"...t Ruff formatting
+
+Format the bus messaging test file with the Ruff version used by the parent repository lint job.
+
+Confidence: high
+
+Scope-risk: narrow
+
+Tested: uv run ruff format on affected file
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",0909f0ef43818dc69ad296d151fd8ba69e5f8cda4823712a827411e8f5207dee,211,253,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,778de0efe76d1ef9bf35e8b324fbdb40a7f03fd6,,focal_commit,1.0,"...duce a branch behind origin/main and risk a rollback-shaped PR.
+
+Confidence: high
+
+Scope-risk: moderate
+
+Tested: focused enhanced_agent_bus messaging and adapter tests passed earlier in this session
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",eda4c8436a96d66f0899d70156173ef8331e5cf0a5d3e6c88b8c74222d967090,647,689,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,b4f28f36e8b8b9e91b8e41fd3c068fa9bff2f70b,,focal_commit,1.0,"...past and module loading crashed.
+
+Catch any exception during the river import and fall back to
+RIVER_AVAILABLE=False, matching how the codebase already treats other
+fragile optional ML dependencies.
+
+Co-authored-by: Claude Sonnet 4.6 <noreply@anthropic.com>",fdefe1ed9c4b696c38d566a80497f434d2d36a99459601e00bb286ca82179816,524,546,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,5dc8e1a9d60dac16abb52d6511d098ddaf96d2e9,9.0,pr_sibling_commit,1.0,"...past and module loading crashed.
+
+Catch any exception during the river import and fall back to
+RIVER_AVAILABLE=False, matching how the codebase already treats other
+fragile optional ML dependencies.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",eb028de9707414cbb31e647f21fc88ac63f8996af398ccbb75f3cead5a47a605,519,541,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,5dc8e1a9d60dac16abb52d6511d098ddaf96d2e9,,focal_commit,1.0,"...past and module loading crashed.
+
+Catch any exception during the river import and fall back to
+RIVER_AVAILABLE=False, matching how the codebase already treats other
+fragile optional ML dependencies.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",eb028de9707414cbb31e647f21fc88ac63f8996af398ccbb75f3cead5a47a605,519,541,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,6d493250d82d1bc103953fd58581f8d55cc1efa8,,focal_commit,1.0,"...past and module loading crashed.
+
+Catch any exception during the river import and fall back to
+RIVER_AVAILABLE=False, matching how the codebase already treats other
+fragile optional ML dependencies.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",eb028de9707414cbb31e647f21fc88ac63f8996af398ccbb75f3cead5a47a605,519,541,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,9434ba9927b028f26a3f498db2c2dfa2fd74cf80,,focal_commit,1.0,"...drift.
+
+Force the invariant explicitly: if the post-softmax sum drifts >1e-3 from
+1.0, renormalize.  Also drop the dead `len(weight_list)` line and skip the
+softmax entirely on an empty weight dict.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",b842f8f4aa6384311485919ba61f93bd3d12ad80e18cf045abec6785dc5efc0d,611,633,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,9b462d1036b747fc22af6fa4174e71960e61f09f,,focal_commit,1.0,"...dependency_bridge_coverage.py: specify logger= in caplog.at_level
+  so named structlog logger threshold is set correctly
+
+Pre-existing failures (hardware/model): test_accuracy_parity (4), unchanged.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",1c497b5dfa7e5f4dd8bc3ef5dd1b8f451422f285ee62d58546ec4d927407dcc2,1144,1166,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,d636e694e484ed631c9fe448698267d0985aded9,,focal_commit,1.0,"...buteError in TestInitializeBatchProcessorState. Moving it to a
+real module-level import (no circular-import risk) makes the name
+patchable and removes the redundant local import inside the function.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",a70f50283711e315f66b4358f8d509131e0dde3b9caba47ec50a00ad0df87620,410,432,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,b4f06576967857284a5a619f12b3f255eb09ab79,,focal_commit,1.0,"...eGovernanceEngine is imported only under TYPE_CHECKING, so using
+it in runtime-evaluated function signatures raises NameError when sklearn
+is unavailable. Quoting the return types defers evaluation.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",5bb53f86f6d54c8883d320e71fed907fe002c9ad274103eae40909d0665bb61d,282,304,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,35f26cbc1bc525ae8fa0ae1094008a61a859adfd,,focal_commit,1.0,"...
+TypeError: issubclass() arg 2 must be a class... The narrow
+(ModuleNotFoundError, ValueError) catch missed this. Broadened to
+Exception so available() safely returns False on any import-time crash.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",77283bfe6d58b5f67cfdab9cf42c33e79ecbd2f70ff8d5880de1499c934b782a,350,372,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,f5ac8b27b9d3a493977e3d38cf3af135d325941c,,focal_commit,1.0,"...crashes when
+torch is not installed, failing the module-level sklearn import. Wrap in
+try/except and add an ImportError guard in __init__ so test collection
+and non-ML codepaths continue unaffected.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",a48793d264ae679278baa5b203048694b8ef4c65d7b9888917cc1c1c2061cc73,336,358,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c61483255becc103f7492df7d29d5e2dab2aa33c,,focal_commit,1.0,"...format on 5 drift files surfaced by parent CI's
+`ruff format --check`:
+
+  __init__.py
+  deliberation_layer/impact_scorer.py
+  eval_api_app_startup.py
+  eval_impact_scorer.py
+  governance/__init__.py
+
+Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",f8832469f84365ec2618f8b739608f3146e0c81f3565f25924c1107a7c905a5f,1180,1202,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,66efc3bcec540e5c59290d9174f611443b0d9e84,6.0,pr_sibling_commit,1.0,"...format on 5 drift files surfaced by parent CI's
+`ruff format --check`:
+
+  __init__.py
+  deliberation_layer/impact_scorer.py
+  eval_api_app_startup.py
+  eval_impact_scorer.py
+  governance/__init__.py
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",e68cfa997291e5e91c5bca5e57b9002e9028153356928e309d6fee8c6147fe0c,1175,1197,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,,6.0,pr_envelope,,"....py\`
+
+Auto-formatted with \`ruff format\`.
+
+\`ruff check .\` clean, \`ruff format --check .\` clean (one foreign new file \`security/oja_online_pca.py\` is from another agent and not in this PR).
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)",defb24fe9ed69039c1f7eb1a9f12738fa97050be7e8e6f50918d93769ae81cc4,1230,1257,Claude Code,interactive_assistant,pr_body_message_signature,WEAK_CONTEXT,Generated with [Claude Code,verified,pr,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,66efc3bcec540e5c59290d9174f611443b0d9e84,,focal_commit,1.0,"...format on 5 drift files surfaced by parent CI's
+`ruff format --check`:
+
+  __init__.py
+  deliberation_layer/impact_scorer.py
+  eval_api_app_startup.py
+  eval_impact_scorer.py
+  governance/__init__.py
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",e68cfa997291e5e91c5bca5e57b9002e9028153356928e309d6fee8c6147fe0c,1175,1197,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,411f793a43a9141ca39cd1864cd39e71bedc948a,,focal_commit,1.0,"... dir (sdpc/__init__.py, security/__init__.py
+modified by another agent). Claude-authored under user's ""check fix and
+merge"" override; reviewer pass: oh-my-claudecode:code-reviewer PASS.
+
+
+
+---------
+
+Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",abbf31dfde5dddd71e44a1781a0daa85e4d999098afb05cf00843bf2793da401,2265,2287,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,ba86a5fcb686bded7e1abf75d92fbd20ba136726,5.0,pr_sibling_commit,1.0,"... ruff check . -> All checks passed
+- ruff format --check . -> 7142 files already formatted
+
+Once this lands on main, the parent ACGS-system repo can re-bump the
+enhanced_agent_bus submodule pointer.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* fix(conftest): no-op TestClient shim when not under parent ACGS repo
+
+Bus standalone CI was crashing with FileNotFoundError because
+_install_root_test...",d0573bc417bfb1d52291cd346d91ffc6ee9d12d69dcd68a566150cc7b2990270,860,882,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,,5.0,pr_envelope,,"...ain` for **separate** pre-existing reasons (numpy / sklearn / scipy not in `[dev]` extras). This PR doesn't fix that — it should be admin-merged the same way `dislovelhl/enhanced-agent-bus#5` was.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)",b6e90748d48125c986bd9bb7922d6fb2d96a956a3b6c1d61144b964eea0d1ff5,1394,1421,Claude Code,interactive_assistant,pr_body_message_signature,WEAK_CONTEXT,Generated with [Claude Code,verified,pr,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,ba86a5fcb686bded7e1abf75d92fbd20ba136726,,focal_commit,1.0,"... ruff check . -> All checks passed
+- ruff format --check . -> 7142 files already formatted
+
+Once this lands on main, the parent ACGS-system repo can re-bump the
+enhanced_agent_bus submodule pointer.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* fix(conftest): no-op TestClient shim when not under parent ACGS repo
+
+Bus standalone CI was crashing with FileNotFoundError because
+_install_root_test...",d0573bc417bfb1d52291cd346d91ffc6ee9d12d69dcd68a566150cc7b2990270,860,882,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,b1e903bb1bf2ddf4854995ee39405d87b52a9455,,focal_commit,1.0,"...ka adapter update
+- eval_*.py: matching evaluation updates
+- tests: middleware +69, agent_health, circuit_breaker, compat_shims
+- pyproject.toml, __init__.py, _compat/metrics/__init__.py: re-exports
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",b69f5f2596f7b9c849ba066f6b52f76e26ea086e791c640d446048097537a1bc,526,548,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,23d9f184d03f4a3450546bb458dcd9c13013e622,,focal_commit,1.0,"chore: gitignore agent state and build artifacts
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",149212fad106524c32847ab54661b61930b9f7fc6b51dca2d933db46f376a283,50,72,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4422fcc3a1f85d1c46ce61c6d0d7867504f5ae0f,,focal_commit,1.0,"...he gateway URL when the
+provider-specific OPENAI_API_BASE / ANTHROPIC_API_BASE is not set.
+
+Default behaviour (no BRAINTRUST_GATEWAY flag) is unchanged — direct
+provider keys and endpoints are used.
+
+Co-Authored-By: Claude Opus 4.7 <noreply@anthropic.com>",829768d845d617bf15f512ebcd12abfb810cc473b71c7c483e8d978c521a6909,516,538,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,bf5183f85d4463f330229f282860ba9cb0bf2dc4,,focal_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be revert...",0fd93172a2ec5a3c583c47dd238ce87e7b898737354366c4025c4678e458e0da,526,548,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,bf5183f85d4463f330229f282860ba9cb0bf2dc4,,focal_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* chore(deliberation): simplify judge anchors and governance scope
+
+- FederatedJudgeAnchor: cache ThreadPoolExecutor with close()/CM +
+  weakref finalizer, drop dead _agg_l...",420450007a77671b104b78736c7516895c0cf25cc8e31664de9d444ff9b145b5,2324,2366,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8e7b1c8b7d838ef3d485e4830e27e097e3ea9dda,4.0,pr_sibling_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be revert...",0fd93172a2ec5a3c583c47dd238ce87e7b898737354366c4025c4678e458e0da,442,464,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8e7b1c8b7d838ef3d485e4830e27e097e3ea9dda,4.0,pr_sibling_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* chore(deliberation): simplify judge anchors and governance scope
+
+- FederatedJudgeAnchor: cache ThreadPoolExecutor with close()/CM +
+  weakref finalizer, drop dead _agg_l...",420450007a77671b104b78736c7516895c0cf25cc8e31664de9d444ff9b145b5,2240,2282,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,2495dff74f166dc811f0610481f52e6699518267,4.0,pr_sibling_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be revert...",0fd93172a2ec5a3c583c47dd238ce87e7b898737354366c4025c4678e458e0da,442,464,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,2495dff74f166dc811f0610481f52e6699518267,4.0,pr_sibling_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* chore(deliberation): simplify judge anchors and governance scope
+
+- FederatedJudgeAnchor: cache ThreadPoolExecutor with close()/CM +
+  weakref finalizer, drop dead _agg_l...",420450007a77671b104b78736c7516895c0cf25cc8e31664de9d444ff9b145b5,2240,2282,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,590f9e9a202c998fb7efb1b5d67c210d19da3bd0,4.0,pr_sibling_commit,1.0,"...c (force mirror corruption,
+  assert rebuild restores correctness)
+- test_latency_window_handles_duplicate_samples (duplicate eviction
+  semantics)
+
+Tests: 70/70 tests/test_context_memory.py passed.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",dbbf4037c968f145ab9d97833de6ced917748abde9667d5a97d1191988b6e140,1305,1347,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8b0f61ce96b70b6ce59caca711325584a887c6d3,4.0,pr_sibling_commit,1.0,"...ry from the
+combined mypy overrides block in pyproject.toml so the package is
+now type-checked under the same rules as core modules. Zero new
+mypy errors in llm_adapters/ after lifting the override.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",e5e218a7df06d9b5ed42bd13e3fe6694908d3492d4de448e31a6816dd78f0cd8,492,534,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,3d7370b9a1adc2e2c678a879e9159b75c07d30b3,4.0,pr_sibling_commit,1.0,"...eturn True' statements inside check_agent_authorization()
+and evaluate_policy() function bodies in opa_client/core.py. Management
+paths (load_policy/load_bundle_from_url/_rollback_to_lkg) unchanged.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",47b85dfb7fdac44bdd999fd9b6e20de1b1d6688db19613475084780c385db2ed,713,755,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,9470c30cbd984f320c3414f02e09705fe22badef,4.0,pr_sibling_commit,1.0,"...aker.py — 5 tests: CLOSED/OPEN/HALF_OPEN transitions
+- tests/test_agent_health.py — 6 tests: models + validators + metric emit
+
+All 17 new tests pass. Combined Cat 1+7+8 gate: 48 passed, 36 skipped.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",8ff39f670c8d6170aa9876ddae0e5a3afafd8d4ce9dfa3c297be64f83791926e,613,655,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,1190496f800bfa57b7506c97c11ebfe40aaf4e5b,4.0,pr_sibling_commit,1.0,"...s that are out of
+scope for this audit (incremental fix is a separate work item).
+
+Gate 4: mypy -m enhanced_agent_bus._ext_pqc -m enhanced_agent_bus._ext_decision_store => 0 errors, no glob warning.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",d66127ff6189ae54ca6f1908a96e0c5df590e50f5c772359b279bbdb84ac3deb,609,651,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,d123debaf2723375bfcd92de29054210b3e2b0a2,4.0,pr_sibling_commit,1.0,"...ncyNotAvailableError in production
+  - slowapi degrades gracefully in dev
+  - tenant-context fallback returns 400 SECURITY_FALLBACK_REJECTED
+
+Gate 5: pytest tests/test_fallback_stubs.py => 3 passed.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",21949ec19f1821ff6184384db5e0e3f0b100439e22af1c89bbcff140434b3666,790,832,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,116581a4bec9e1360b1a12b5dd838363fb104c85,4.0,pr_sibling_commit,1.0,"...hemselves remain
+local (TYPE_CHECKING + try/except ImportError) per the optional-dependency
+fallback stub pattern documented in AGENTS.md.
+
+Tests: 6 passed (3 new for ext coverage + 3 pre-existing).
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",5eee4e2722e5eb52a0b6e71d80b6e4c0d7e8c969d1ea3c5fd23aa906eada3876,1123,1165,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,1aaee002d3f0b9c5c2cf2735b034f8baf59da71b,4.0,pr_sibling_commit,1.0,"...e_processor_*.py + tests/test_autonomy_tiers.py +
+tests/test_cellular_resilience.py => 124 passed, 1 pre-existing failure
+(test_opa_client_initialized fails identically on HEAD without this change).
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",f88e4ab2e046fbe9436b9ab8df088ccfd9340008f3fe7646e3c738676535c9f0,1390,1432,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8291ca3ac02c8d15259bf81e9eb840594095778c,4.0,pr_sibling_commit,1.0,"... Route table before vs after: DIFF_EXIT=0 (all 15 endpoints preserved,
+    same methods, same paths, same handler names, same prefix/tags).
+  - pytest -k tenant: 1546 passed, 40 skipped, 0 failures.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",e678846167701a28c0beb85c101213de7929dc8d05767ac63926089dbee57189,1488,1530,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,ea0f73db33d6e5a82772bfea64136e89f6742326,4.0,pr_sibling_commit,1.0,"... 7 re-run: pytest on tests/test_message_processor_* +
+tests/test_autonomy_tiers.py + tests/test_cellular_resilience.py =>
+124 passed, 1 pre-existing failure (test_opa_client_initialized,
+unchanged).
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",aacc6ce678896705e5f0905153c0ec7e13365c72c2c243600c121ab75f2f338a,849,891,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4efb4ad39a170b5055dae1c44a4795b5663c08bd,4.0,pr_sibling_commit,1.0,"...Close out RALPLAN-DR eab-full-audit: all 8 stories shipped, architect
+verified PASS, ai-slop-cleaner 8/9 CLEAN (1 MINOR non-blocking), full
+regression confirms zero new failures vs baseline 2495dff.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",5099d7fe8f8b0b5bcb2a0f632e70e13ccbc6e02d6d2a5dfe09851a995f215d3c,252,294,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c38ff705a72dd6376cbda4ec71e443445c11743e,4.0,pr_sibling_commit,1.0,"...h_orchestration from disallow_untyped_defs. All modules in
+these cohorts now carry explicit type annotations and pass strict mypy.
+
+Adds test_ext_shim_fallbacks.py to validate _ext_* shim behaviour.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",7addc06820adbd22618fae687b3fab789d9b081d40bbfbbbcc584ab0f5a4a054,414,436,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,96d3812644bd6a4348757c868dc7ea81f598a484,4.0,pr_sibling_commit,1.0,"...message_processor sub-modules and routes/tenants/_shared.py exposed
+by the US-007/US-008 surface split. Adds test_split_surface_cleanup.py
+(4 tests, all passing) to lock in the post-split contracts.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",d15cdeea6985281f12f8690bf10d0fee94ecff7f2db8ae139b30493526de488f,347,369,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,7561ba07082f1e323e633c2a047df97b29aa109a,4.0,pr_sibling_commit,1.0,"...maps changed files to focused
+  ruff/mypy/py_compile/pytest commands
+- skills/eab-focused-verify/SKILL.md: targeted verify workflow
+- skills/eab-stop-gate-review/SKILL.md: stop-gate review checklist
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",9dddb8f0a48497112bb64800cf25e04eab375e0cb6fac7ac38e48922e1fd277a,734,756,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4088121fa186b994d127519b207761fceab90af8,4.0,pr_sibling_commit,1.0,"...artifacts from the index.
+
+docs/ARCHITECTURE.md: high-level architecture overview for this package.
+
+tests/test_data_flywheel_metrics.py: 9 tests for the data flywheel
+metrics surface (all passing).
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",f11bc4f338cf4431bb3199b1e4d6e37ba0f9940d01e031928fa7497b04f56257,376,398,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,00c2d663b97176c3b104c91ff885087dbb523a56,4.0,pr_sibling_commit,1.0,"...- docs/AGENT_SKILL_AUDIT.md: agent/skill inventory with keep/remove rationale
+- docs/RUNTIME_OPTIMIZATION_REPORT.md: startup baseline, blocker fixes,
+  import timings, and remaining cold-start risks
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",305279956ab443be9f7d3b3aa41915f28446576f4314b6fee117204f4afb27cf,1231,1253,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,99e1178a1bdb751961ce3de8acb5654e1d2c9955,4.0,pr_sibling_commit,1.0,"... when python3 absent
+- json.JSONDecodeError and IndexError both exit 2 with diagnostic
+
+All four cases verified: allow (benign), block (artifact path),
+block (malformed JSON), block (empty payload).
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",75f138b6bc7b9874b3e73edc30cc79888a643eb4c830c29c3f55e1fb7dba1d7f,552,574,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,18f6ce7559445e0d53e828e640f21253f42b3bfd,4.0,pr_sibling_commit,1.0,"...fined
+
+Reformats single-line star-import of private names to explicit multi-line
+form with type: ignore[attr-defined] so mypy does not flag private symbol
+access on the re-exported registry helpers.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",13272e16ad5d537d8334440887f199683a87fb8252d066d6d30ce7f325820822,275,297,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,072cf82113413051ae595ffd67243beda3f661b3,4.0,pr_sibling_commit,1.0,"...hook-errors.log. The directory was missing, causing a
+PostToolUse:Bash hook error on every tool call. Created the directory
+and added .remember/ to .gitignore so plugin runtime state is not tracked.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",484231462fd9969ce805570aeb52f16a3c14de1137b0d1cf1c15884092d7a375,349,371,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,50b5fa0bc0b7523701f64619d90aef74cd505e24,4.0,pr_sibling_commit,1.0,"...ase_none_when_sqlalchemy_absent to
+exercise the Base=None path when both src.core.shared.database.session
+and sqlalchemy.orm are unavailable. Previously only the sqlalchemy-present
+path was covered.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",c8c2291992b19a6b9f86097aba2565f18e86cfc272972d54fbe18d379fba39e8,562,584,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,a9665d3eb82cdbbdf8e75b56b1493884bf721735,4.0,pr_sibling_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be revert...",0fd93172a2ec5a3c583c47dd238ce87e7b898737354366c4025c4678e458e0da,459,481,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,a9665d3eb82cdbbdf8e75b56b1493884bf721735,4.0,pr_sibling_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* chore(deliberation): simplify judge anchors and governance scope
+
+- FederatedJudgeAnchor: cache ThreadPoolExecutor with close()/CM +
+  weakref finalizer, drop dead _agg_l...",420450007a77671b104b78736c7516895c0cf25cc8e31664de9d444ff9b145b5,3145,3187,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c79b921ef4699a5dc7c6e061b27014115ad18c02,4.0,pr_sibling_commit,1.0,"...ing a duplicate-agent-id candidate with different
+text to produce an agreed=True result whose winner_text does not match the
+signed hash.  Recovery now also checks _text_hash(c.text) == best_key[1].
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",037f3fa2d6f9c8291c8eedbba675ba7ed6bd8726960c7b21051a6e1e54bf4e65,712,734,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4613d30f5a546fd2d74b6bcf6f4e62bbaad0064a,4.0,pr_sibling_commit,1.0,"...p and impact-scorer-opt
+
+eval_eab_startup.py: 5-sample median cold-import latency, outputs startup_ms
+eval_impact_scorer.py: DistilBERT P99 latency via benchmark_gpu_decision, outputs latency_p99_ms
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",94830ea5eda4982cedab0576b7573e42dab4b14a89d046253057ca901e84d9a0,256,278,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,cc103ce5ee118f308ef94750ecc0e855745fafa8,4.0,pr_sibling_commit,1.0,"...che by text key (_ort_score_cache).
+P99: 194ms → 8ms uncached, 0.018ms warm cache (~24x / ~10,800x).
+
+Autoresearch branches: autoresearch/eab-startup (15 exp), autoresearch/impact-scorer-opt (5 exp)
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",90cb17816851d30d0690fc63c4865ac37867de4e2f6fa76d43524eba79b0e162,628,650,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,f63f28b151835108f6787cebc7a21cbfa1645574,4.0,pr_sibling_commit,1.0,"style(eab): fix import sort in impact_scorer.py (ruff I001)
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",942cb7630894e63588a788b5d7fe77ff146c446128976091bb3727e296f26493,61,83,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,1547034d9dc031a0ecc09df74ad9258f88b0854b,4.0,pr_sibling_commit,1.0,"chore(api-app-startup): add eval_api_app_startup.py for autoresearch loop
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",e8ed8f4af9c2df694c393d21241538b7635b0042883a694a7809efca067b5b4a,75,97,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,dc9573099ac441838c4789911097e794e3c8576c,4.0,pr_sibling_commit,1.0,"... all 11 core route module imports from module-level to
+_register_core_routers() call time using import_module(). Routes were
+already transitively cached; result neutral at 2710ms vs baseline 2685ms.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",14b2218a86d5460cd3d1b870e5cff54c57771378d04072c1619e523ba1cc1409,271,293,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,85ef59b7b00ad17f162607b2a173f2839eebdaa2,4.0,pr_sibling_commit,0.0,"...odels -> data_flywheel -> dataset_builder
+-> persistence.repository -> models. Further gains require upstream work in
+message_processor.py, governance.democratic_governance (torch), or persistence/.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",fa8704ffb88f773789bdfb3d16cdd40063ac9f333f3a463b9e6ff2d05c3ee9f3,937,959,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,e9cbdb3d82ef046fd44295a9367ec12be8852aeb,4.0,pr_sibling_commit,1.0,"...lbacks
+- _compat/cache/manager.py: add _FallbackTieredCacheConfig stub (TieredCacheConfig=None was crashing callers)
+- profiling/benchmark_gpu_decision.py: simplify scorer init, always use ONNX path
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",0fb49dd1ec68c44806682e692605b5bf61729164edf7e17dded9b9cfacdeb7a5,541,563,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,,4.0,pr_envelope,,"...API with lazy \`__getattr__\`, 73 routes
+- [x] Merge conflict resolved (FJA hash+agent\_id check preserved)
+- [ ] Full \`make test-bus\` on CI
+- [ ] Verify impact-scorer perf regression test holds
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)",400b2446545156693684ac7aebba578ab74d016f62e7f64ca4a2b50a6ef0cef3,2813,2840,Claude Code,interactive_assistant,pr_body_message_signature,WEAK_CONTEXT,Generated with [Claude Code,verified,pr,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,e9cbdb3d82ef046fd44295a9367ec12be8852aeb,,focal_commit,1.0,"...lbacks
+- _compat/cache/manager.py: add _FallbackTieredCacheConfig stub (TieredCacheConfig=None was crashing callers)
+- profiling/benchmark_gpu_decision.py: simplify scorer init, always use ONNX path
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",0fb49dd1ec68c44806682e692605b5bf61729164edf7e17dded9b9cfacdeb7a5,541,563,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,dc9573099ac441838c4789911097e794e3c8576c,,focal_commit,1.0,"... all 11 core route module imports from module-level to
+_register_core_routers() call time using import_module(). Routes were
+already transitively cached; result neutral at 2710ms vs baseline 2685ms.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",14b2218a86d5460cd3d1b870e5cff54c57771378d04072c1619e523ba1cc1409,271,293,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,1547034d9dc031a0ecc09df74ad9258f88b0854b,,focal_commit,1.0,"chore(api-app-startup): add eval_api_app_startup.py for autoresearch loop
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",e8ed8f4af9c2df694c393d21241538b7635b0042883a694a7809efca067b5b4a,75,97,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,f63f28b151835108f6787cebc7a21cbfa1645574,,focal_commit,1.0,"style(eab): fix import sort in impact_scorer.py (ruff I001)
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",942cb7630894e63588a788b5d7fe77ff146c446128976091bb3727e296f26493,61,83,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,cc103ce5ee118f308ef94750ecc0e855745fafa8,,focal_commit,1.0,"...che by text key (_ort_score_cache).
+P99: 194ms → 8ms uncached, 0.018ms warm cache (~24x / ~10,800x).
+
+Autoresearch branches: autoresearch/eab-startup (15 exp), autoresearch/impact-scorer-opt (5 exp)
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",90cb17816851d30d0690fc63c4865ac37867de4e2f6fa76d43524eba79b0e162,628,650,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4613d30f5a546fd2d74b6bcf6f4e62bbaad0064a,,focal_commit,1.0,"...p and impact-scorer-opt
+
+eval_eab_startup.py: 5-sample median cold-import latency, outputs startup_ms
+eval_impact_scorer.py: DistilBERT P99 latency via benchmark_gpu_decision, outputs latency_p99_ms
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",94830ea5eda4982cedab0576b7573e42dab4b14a89d046253057ca901e84d9a0,256,278,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c79b921ef4699a5dc7c6e061b27014115ad18c02,,focal_commit,1.0,"...ing a duplicate-agent-id candidate with different
+text to produce an agreed=True result whose winner_text does not match the
+signed hash.  Recovery now also checks _text_hash(c.text) == best_key[1].
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",037f3fa2d6f9c8291c8eedbba675ba7ed6bd8726960c7b21051a6e1e54bf4e65,712,734,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,a9665d3eb82cdbbdf8e75b56b1493884bf721735,,focal_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be revert...",0fd93172a2ec5a3c583c47dd238ce87e7b898737354366c4025c4678e458e0da,459,481,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,a9665d3eb82cdbbdf8e75b56b1493884bf721735,,focal_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* chore(deliberation): simplify judge anchors and governance scope
+
+- FederatedJudgeAnchor: cache ThreadPoolExecutor with close()/CM +
+  weakref finalizer, drop dead _agg_l...",420450007a77671b104b78736c7516895c0cf25cc8e31664de9d444ff9b145b5,3145,3187,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,50b5fa0bc0b7523701f64619d90aef74cd505e24,,focal_commit,1.0,"...ase_none_when_sqlalchemy_absent to
+exercise the Base=None path when both src.core.shared.database.session
+and sqlalchemy.orm are unavailable. Previously only the sqlalchemy-present
+path was covered.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",c8c2291992b19a6b9f86097aba2565f18e86cfc272972d54fbe18d379fba39e8,562,584,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,072cf82113413051ae595ffd67243beda3f661b3,,focal_commit,1.0,"...hook-errors.log. The directory was missing, causing a
+PostToolUse:Bash hook error on every tool call. Created the directory
+and added .remember/ to .gitignore so plugin runtime state is not tracked.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",484231462fd9969ce805570aeb52f16a3c14de1137b0d1cf1c15884092d7a375,349,371,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,18f6ce7559445e0d53e828e640f21253f42b3bfd,,focal_commit,1.0,"...fined
+
+Reformats single-line star-import of private names to explicit multi-line
+form with type: ignore[attr-defined] so mypy does not flag private symbol
+access on the re-exported registry helpers.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",13272e16ad5d537d8334440887f199683a87fb8252d066d6d30ce7f325820822,275,297,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,99e1178a1bdb751961ce3de8acb5654e1d2c9955,,focal_commit,1.0,"... when python3 absent
+- json.JSONDecodeError and IndexError both exit 2 with diagnostic
+
+All four cases verified: allow (benign), block (artifact path),
+block (malformed JSON), block (empty payload).
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",75f138b6bc7b9874b3e73edc30cc79888a643eb4c830c29c3f55e1fb7dba1d7f,552,574,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,00c2d663b97176c3b104c91ff885087dbb523a56,,focal_commit,1.0,"...- docs/AGENT_SKILL_AUDIT.md: agent/skill inventory with keep/remove rationale
+- docs/RUNTIME_OPTIMIZATION_REPORT.md: startup baseline, blocker fixes,
+  import timings, and remaining cold-start risks
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",305279956ab443be9f7d3b3aa41915f28446576f4314b6fee117204f4afb27cf,1231,1253,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4088121fa186b994d127519b207761fceab90af8,,focal_commit,1.0,"...artifacts from the index.
+
+docs/ARCHITECTURE.md: high-level architecture overview for this package.
+
+tests/test_data_flywheel_metrics.py: 9 tests for the data flywheel
+metrics surface (all passing).
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",f11bc4f338cf4431bb3199b1e4d6e37ba0f9940d01e031928fa7497b04f56257,376,398,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,7561ba07082f1e323e633c2a047df97b29aa109a,,focal_commit,1.0,"...maps changed files to focused
+  ruff/mypy/py_compile/pytest commands
+- skills/eab-focused-verify/SKILL.md: targeted verify workflow
+- skills/eab-stop-gate-review/SKILL.md: stop-gate review checklist
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",9dddb8f0a48497112bb64800cf25e04eab375e0cb6fac7ac38e48922e1fd277a,734,756,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,96d3812644bd6a4348757c868dc7ea81f598a484,,focal_commit,1.0,"...message_processor sub-modules and routes/tenants/_shared.py exposed
+by the US-007/US-008 surface split. Adds test_split_surface_cleanup.py
+(4 tests, all passing) to lock in the post-split contracts.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",d15cdeea6985281f12f8690bf10d0fee94ecff7f2db8ae139b30493526de488f,347,369,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c38ff705a72dd6376cbda4ec71e443445c11743e,,focal_commit,1.0,"...h_orchestration from disallow_untyped_defs. All modules in
+these cohorts now carry explicit type annotations and pass strict mypy.
+
+Adds test_ext_shim_fallbacks.py to validate _ext_* shim behaviour.
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",7addc06820adbd22618fae687b3fab789d9b081d40bbfbbbcc584ab0f5a4a054,414,436,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4efb4ad39a170b5055dae1c44a4795b5663c08bd,,focal_commit,1.0,"...Close out RALPLAN-DR eab-full-audit: all 8 stories shipped, architect
+verified PASS, ai-slop-cleaner 8/9 CLEAN (1 MINOR non-blocking), full
+regression confirms zero new failures vs baseline 2495dff.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",5099d7fe8f8b0b5bcb2a0f632e70e13ccbc6e02d6d2a5dfe09851a995f215d3c,252,294,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,ea0f73db33d6e5a82772bfea64136e89f6742326,,focal_commit,1.0,"... 7 re-run: pytest on tests/test_message_processor_* +
+tests/test_autonomy_tiers.py + tests/test_cellular_resilience.py =>
+124 passed, 1 pre-existing failure (test_opa_client_initialized,
+unchanged).
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",aacc6ce678896705e5f0905153c0ec7e13365c72c2c243600c121ab75f2f338a,849,891,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8291ca3ac02c8d15259bf81e9eb840594095778c,,focal_commit,1.0,"... Route table before vs after: DIFF_EXIT=0 (all 15 endpoints preserved,
+    same methods, same paths, same handler names, same prefix/tags).
+  - pytest -k tenant: 1546 passed, 40 skipped, 0 failures.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",e678846167701a28c0beb85c101213de7929dc8d05767ac63926089dbee57189,1488,1530,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,1aaee002d3f0b9c5c2cf2735b034f8baf59da71b,,focal_commit,1.0,"...e_processor_*.py + tests/test_autonomy_tiers.py +
+tests/test_cellular_resilience.py => 124 passed, 1 pre-existing failure
+(test_opa_client_initialized fails identically on HEAD without this change).
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",f88e4ab2e046fbe9436b9ab8df088ccfd9340008f3fe7646e3c738676535c9f0,1390,1432,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,116581a4bec9e1360b1a12b5dd838363fb104c85,,focal_commit,1.0,"...hemselves remain
+local (TYPE_CHECKING + try/except ImportError) per the optional-dependency
+fallback stub pattern documented in AGENTS.md.
+
+Tests: 6 passed (3 new for ext coverage + 3 pre-existing).
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",5eee4e2722e5eb52a0b6e71d80b6e4c0d7e8c969d1ea3c5fd23aa906eada3876,1123,1165,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,d123debaf2723375bfcd92de29054210b3e2b0a2,,focal_commit,1.0,"...ncyNotAvailableError in production
+  - slowapi degrades gracefully in dev
+  - tenant-context fallback returns 400 SECURITY_FALLBACK_REJECTED
+
+Gate 5: pytest tests/test_fallback_stubs.py => 3 passed.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",21949ec19f1821ff6184384db5e0e3f0b100439e22af1c89bbcff140434b3666,790,832,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,1190496f800bfa57b7506c97c11ebfe40aaf4e5b,,focal_commit,1.0,"...s that are out of
+scope for this audit (incremental fix is a separate work item).
+
+Gate 4: mypy -m enhanced_agent_bus._ext_pqc -m enhanced_agent_bus._ext_decision_store => 0 errors, no glob warning.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",d66127ff6189ae54ca6f1908a96e0c5df590e50f5c772359b279bbdb84ac3deb,609,651,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,9470c30cbd984f320c3414f02e09705fe22badef,,focal_commit,1.0,"...aker.py — 5 tests: CLOSED/OPEN/HALF_OPEN transitions
+- tests/test_agent_health.py — 6 tests: models + validators + metric emit
+
+All 17 new tests pass. Combined Cat 1+7+8 gate: 48 passed, 36 skipped.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",8ff39f670c8d6170aa9876ddae0e5a3afafd8d4ce9dfa3c297be64f83791926e,613,655,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,3d7370b9a1adc2e2c678a879e9159b75c07d30b3,,focal_commit,1.0,"...eturn True' statements inside check_agent_authorization()
+and evaluate_policy() function bodies in opa_client/core.py. Management
+paths (load_policy/load_bundle_from_url/_rollback_to_lkg) unchanged.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",47b85dfb7fdac44bdd999fd9b6e20de1b1d6688db19613475084780c385db2ed,713,755,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8b0f61ce96b70b6ce59caca711325584a887c6d3,,focal_commit,1.0,"...ry from the
+combined mypy overrides block in pyproject.toml so the package is
+now type-checked under the same rules as core modules. Zero new
+mypy errors in llm_adapters/ after lifting the override.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",e5e218a7df06d9b5ed42bd13e3fe6694908d3492d4de448e31a6816dd78f0cd8,492,534,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,b944180a1b53b9bc2624aea87ab5533691594a84,,focal_commit,1.0,"...ubclass InMemoryFrozenJudgeAnchor; parametrize
+  ClinicalSandbox attribute tests.
+
+Codex adversarial review: approve (no material findings).
+
+---------
+
+Co-authored-by: dislovelhl <martin@git.com.co>
+Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",7d890a8631ec9e5c6e5f6ec6bd97bf5bbd979a8a202aea530f463d5d66b51209,3022,3044,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,b944180a1b53b9bc2624aea87ab5533691594a84,,focal_commit,1.0,"...ibute tests.
+
+Codex adversarial review: approve (no material findings).
+
+---------
+
+Co-authored-by: dislovelhl <martin@git.com.co>
+Co-authored-by: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",fe4f08a650c0ce4688cf8f11683764f1a03c9e35f3ee53fa1f44231d68ed97d8,3091,3133,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,2495dff74f166dc811f0610481f52e6699518267,3.0,pr_sibling_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be revert...",0fd93172a2ec5a3c583c47dd238ce87e7b898737354366c4025c4678e458e0da,442,464,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,2495dff74f166dc811f0610481f52e6699518267,3.0,pr_sibling_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* chore(deliberation): simplify judge anchors and governance scope
+
+- FederatedJudgeAnchor: cache ThreadPoolExecutor with close()/CM +
+  weakref finalizer, drop dead _agg_l...",420450007a77671b104b78736c7516895c0cf25cc8e31664de9d444ff9b145b5,2240,2282,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,,3.0,pr_envelope,,"...approve, no material findings
+- Codex stop-time review: flagged latent false-agreement on non-normalized embeddings → norm invariant + regression test added
+- Local: 88 passed, 1 skipped, 0 failed
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)",7e9769ee77dd5c687cd3e0bedcdea5d7c94fcfe6b849acf110cf49b2e3129731,1671,1698,Claude Code,interactive_assistant,pr_body_message_signature,WEAK_CONTEXT,Generated with [Claude Code,verified,pr,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,590f9e9a202c998fb7efb1b5d67c210d19da3bd0,,focal_commit,1.0,"...c (force mirror corruption,
+  assert rebuild restores correctness)
+- test_latency_window_handles_duplicate_samples (duplicate eviction
+  semantics)
+
+Tests: 70/70 tests/test_context_memory.py passed.
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",dbbf4037c968f145ab9d97833de6ced917748abde9667d5a97d1191988b6e140,1305,1347,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,2495dff74f166dc811f0610481f52e6699518267,,focal_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be revert...",0fd93172a2ec5a3c583c47dd238ce87e7b898737354366c4025c4678e458e0da,442,464,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,2495dff74f166dc811f0610481f52e6699518267,,focal_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* chore(deliberation): simplify judge anchors and governance scope
+
+- FederatedJudgeAnchor: cache ThreadPoolExecutor with close()/CM +
+  weakref finalizer, drop dead _agg_l...",420450007a77671b104b78736c7516895c0cf25cc8e31664de9d444ff9b145b5,2240,2282,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8e7b1c8b7d838ef3d485e4830e27e097e3ea9dda,,focal_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>
+
+* diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be revert...",0fd93172a2ec5a3c583c47dd238ce87e7b898737354366c4025c4678e458e0da,442,464,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,8e7b1c8b7d838ef3d485e4830e27e097e3ea9dda,,focal_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>
+
+* chore(deliberation): simplify judge anchors and governance scope
+
+- FederatedJudgeAnchor: cache ThreadPoolExecutor with close()/CM +
+  weakref finalizer, drop dead _agg_l...",420450007a77671b104b78736c7516895c0cf25cc8e31664de9d444ff9b145b5,2240,2282,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,fa5efd794720cfee8b961a58f312251fc4c60545,,focal_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",a73aa186bbf59646b2829246fc11767cb3ce91882b2dd3dcaeb8eddd3635be3b,1352,1394,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c29eca084665ab4911a8a71c08f847d625c8dd26,2.0,pr_sibling_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",a73aa186bbf59646b2829246fc11767cb3ce91882b2dd3dcaeb8eddd3635be3b,1347,1389,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,,2.0,pr_envelope,,"...ct_file_paths=lambda *args: []` to confirm `_walk` alone is sufficient
+
+## Test plan
+- [ ] CI passes on 3.11 (currently failing on Depot bus job)
+- [ ] Local: both observation tests pass on 3.14.3
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)",2d9363fed6062ed4f786fbb67db9f8042afb07d97df0dd4bae65a6e7a3e45078,992,1019,Claude Code,interactive_assistant,pr_body_message_signature,WEAK_CONTEXT,Generated with [Claude Code,verified,pr,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,c29eca084665ab4911a8a71c08f847d625c8dd26,,focal_commit,1.0,"...arrow
+Directive: _record_tool_observation must go through _extract_observation_file_paths
+Tested: both observation tests pass locally (Python 3.14.3)
+Not-tested: Python 3.11 directly (CI will cover)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",a73aa186bbf59646b2829246fc11767cb3ce91882b2dd3dcaeb8eddd3635be3b,1347,1389,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4fa87b603bdd8627ebd4e2828d53b92200a1e696,1.0,pr_sibling_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",6e7dc8317366d180eb565f95c9f25c70e1ddd05740a6a90ca58f5b7f336bfae6,369,391,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,bbdf0ec25b08e3360d5b60c0e0cde4a4477a3aaa,1.0,pr_sibling_commit,1.0,"diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be reverted once root cause is known.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",652423419b3d9da03993d3370205643b2c53e2143a9dafcf9719e3e8576e93ef,180,202,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,bbdf0ec25b08e3360d5b60c0e0cde4a4477a3aaa,,focal_commit,1.0,"diag: surface observation import failure on CI
+
+Temporary diagnostic to reveal what's breaking session_observer import
+on Python 3.11 CI. To be reverted once root cause is known.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",652423419b3d9da03993d3370205643b2c53e2143a9dafcf9719e3e8576e93ef,180,202,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,4fa87b603bdd8627ebd4e2828d53b92200a1e696,,focal_commit,1.0,"...uleNotFoundError: No module named 'enhanced_agent_bus.data_flywheel.metrics'`.
+
+Adds the metrics module with evolution assessment, records, summaries, and
+invariant status — all stdlib imports only.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",6e7dc8317366d180eb565f95c9f25c70e1ddd05740a6a90ca58f5b7f336bfae6,369,391,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,67bea100cdef172770c0fc6f62ae3acbc3136902,,focal_commit,1.0,"...odule
+namespace captured at import time and is not safe for tests that
+import review_api_module freshly or after a reload.
+
+Confidence: high
+Scope-risk: narrow
+Tested: test_review_api.py (24 passed)
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",880a6e87490926e5d02bcdb3f203e8cce6691892cdaf2a31d59fe8a2e1d8681b,319,361,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+ACGSpgp/enhanced-agent-bus,3a3769fa2a5eac8d51a60532d9ee69b4d1062d53,,focal_commit,1.0,"...restore formatting baseline after accumulated drift.
+
+Confidence: high
+Scope-risk: narrow
+Tested: full suite (51586 passed, 721 skipped, 5 xfailed, 0 failed)
+Not-tested: concurrent test runs / xdist
+
+Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>",ae4fb29bd0b28c6b406eba97a509704de9636805d66bc917081ba0190ce965ef,692,734,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: Copilot <223556219+Copilot,provisional,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,1e034edb007f2b0ff1cb98982408f7ada435502c,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,bcaf3385d6944e7570ac77f568b216403427d35c,9.0,pr_sibling_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,bcaf3385d6944e7570ac77f568b216403427d35c,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,9023530d4a349f399ff0840206a4f2b3d24ccdd1,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,3c9561dfa48539d404f6294e6ed8d6aebb667b74,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,19c4b47a57a0887cf360eea30dff9acd73d6b2b3,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,5a34a3536e0dff3d4a6754ad7fae30f5826b0fe8,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,e64f56b35bd6b441c40a9d454416a04d357d4e8c,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,0ec236b2500844bab440218faefd623e72a0d7bd,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,440f9d6f9996e174dea2c919a000a8e8040fb2d9,3.0,pr_sibling_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,440f9d6f9996e174dea2c919a000a8e8040fb2d9,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,3d024fc22d322aae1d37f37462bc9b4a1e9d7fa4,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aepokcorporation/aepok_sentinel,9403aef779b1fcfc13a33a37658588f8b05226de,,focal_commit,1.0,,,-1,-1,Claude Code,interactive_assistant,commit_author_email,DIRECT_IDENTITY,noreply@anthropic.com,verified,commit,2026-07-23.r5
+aethelred-foundation/aethelred,,160.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/vault-sdk-int,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,120.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,119.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,116.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,115.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,114.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,113.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,111.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,109.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,108.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,107.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,106.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,105.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,dependabot,unidentified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,75.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/final-share,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,74.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/final-share,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,73.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/security-wave,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,72.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/security-share-fix,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,71.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-fuzz-issues-59-67,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,70.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/bug-bounty-launch-pack,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,68.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/endpoint-drift-cleanup,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,66.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/testnet-image-tag-fix,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,65.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/testnet-launch-surface-fixes,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,64.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/dev-validator-onboarding,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,63.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/release-testnet-sync,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,62.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/protocol-launch-normalization,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,61.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/portfolio-main-sync,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,60.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/portfolio-cleanup,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,57.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/finalize-main-refresh,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,56.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/finalize-main-refresh,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,54.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/finalize-main-ready,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,53.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/finalize-main-ready,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,52.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/deintegrate-dapps-alert-surface,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,42.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/main-release-reconcile,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,41.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/github-ready-deploy-gating,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,40.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/github-readiness-20260404,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,11.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/optimize-readme-logo-20260319,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,10.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-readme-logo-final-20260319,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,9.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/fix-readme-banner-20260319,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred,,8.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/contributor-mailmap-20260319,verified,pr,2026-07-23.r5
+aethelred-foundation/aethelred-sdk-py,,2.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/share-readiness-sdk-py,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,f8b2c115cdb5073427f004325ba2a2d5ef563a40,,focal_commit,1.0,"...(#156)
+
+* Initial plan
+
+* docs: add README folder with Linux, macOS, Lima, ECS, and Terminal guides
+
+Co-authored-by: janschulzik-cmyk <243705586+janschulzik-cmyk@users.noreply.github.com>
+
+---------
+
+Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>
+Co-authored-by: janschulzik-cmyk <243705586+janschulzik-cmyk@users.noreply.github.com>",e1372e621a1f163ec42dbed0b7ddb4a22f65320785f80e2c909bd77e73727def,287,344,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot,provisional,commit,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,156.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-core-ecs-enhancements,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,156.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,157.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-governance-mvp-structure,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,157.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,f8a9106d1697949ca338d432a83895f3c9849349,,focal_commit,1.0,"...ply.github.com>
+
+* Add daemon chat persistence and create os/eden_forge.py with session persistence
+
+Co-authored-by: janschulzik-cmyk <243705586+janschulzik-cmyk@users.noreply.github.com>
+
+---------
+
+Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>
+Co-authored-by: janschulzik-cmyk <243705586+janschulzik-cmyk@users.noreply.github.com>",aecee993acadae8f46d90be3d0f5b56091b4bd0921bb9fa4fe1e74a8ac77977c,507,564,GitHub Copilot,autonomous_implementation,commit_trailer,STRUCTURED_ATTRIBUTION,Co-authored-by: copilot-swe-agent[bot] <198982749+Copilot,provisional,commit,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,154.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-duplicate-geometry-block,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,154.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,155.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-diagnostic-functions,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,155.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,153.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-reliability-issues-eden-ai,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,153.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,152.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-muoncans-optimizer-implementation,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,152.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,150.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-hebbium-engramum-policies,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,150.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,149.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-robustness-improvements-muon-cans,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,149.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,148.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/unify-ci-cd-pipeline,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,148.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,147.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-initiation-script-arc-agi-3,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,147.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,146.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/finalize-eden-ecs-implementation,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,146.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,145.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-zero-copy-telemetry,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,145.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,144.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-muon-optimizer-phase-5,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,144.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,143.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/initialize-decisive-tests-suite,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,143.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,142.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/update-master-compiler-manual-v3-1,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,142.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,141.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-master-compiler-manual,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,141.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,140.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-243922224-1124985379-4ee8eebb-c68d-446e-8610-ce23f7213d36,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,140.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,139.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-chi-bar-logic-issues,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,139.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,138.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/harden-mathematical-integrity,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,138.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,137.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-vetoevent-routing-bug,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,137.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,136.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-runtime-issues-wave-2,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,136.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,135.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/rename-eden-ecs-directory,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,135.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,134.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-tiamat-convergence,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,134.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,133.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-abraxis-features,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,133.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,132.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/consolidate-session-architecture-notes,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,132.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,131.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/review-available-options,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,131.0,pr_envelope,,"...python -m pyright ouroboros_processor.py` and `pytest -q tests/test_processor_source_hygiene.py`, both of which completed successfully (no pyright issues and `2 passed`).
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_699a20b57820832581bc543e8a1b87c1)",1865512e77057eb002fa263cccc9a106153e2e23076234ceb9454d172af5e2ec,635,659,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,130.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/review-available-options,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,130.0,pr_envelope,,"...rs`; ran `ruff check ouroboros_processor.py` which passed; and ran the test suite with `pytest -q -x` which resulted in `503 passed, 25 skipped` with 2 existing warnings.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_699a20b57820832581bc543e8a1b87c1)",f9d4e285f5ea9edce1d6b76c653c52454dec49ce25b446e0dbfc7c469ad75ad5,781,805,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,128.0,pr_envelope,,,,-1,-1,OpenAI Codex,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,codex/review-available-options,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,128.0,pr_envelope,,"... commit markers.
+
+### Testing
+- Ran `pytest -q tests/test_processor.py tests/test_advanced_features.py::TestMobiusHandshakes` which completed with `68 passed, 1 skipped`.
+
+------
+[Codex Task](https://chatgpt.com/codex/tasks/task_e_699a20b57820832581bc543e8a1b87c1)",b8274273ec7055d1f9bf20dc4c071e100190e914e9e0d88959616eb5617cb60d,730,754,OpenAI Codex,autonomous_implementation,pr_session_url,PLATFORM_WORKFLOW,chatgpt.com/codex/tasks/,provisional,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,127.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/update-files-under-must-be-tested,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,127.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,126.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/merge-contributing-md-into-main,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,126.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,125.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-zardd-calibration,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,125.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,124.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-syntax-error-in-rituals-map,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,124.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,123.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-ouroboros-architecture,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,123.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,122.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-cognitive-os-v1-0,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,122.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,121.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/define-vitality-floor-reset,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,121.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,120.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/validate-token-exclusion-constraints,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,120.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,119.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-compatibility-issues,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,119.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,118.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/introduce-eden-ecs-v2-0-0,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,118.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,117.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-codex-reactor-framework,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,117.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,116.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/optimize-os-directory-architecture,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,116.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,115.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-ecosystem-integration-layer,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,115.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,114.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-ecs-self-awareness,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,114.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,113.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/optimize-system-performance,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,113.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,112.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-hybrid-ai-system,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,112.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,111.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-imports-in-eden-ecs,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,111.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,110.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-importerror-in-tests,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,110.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,109.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-vector-highway-architecture,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,109.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,108.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-recursive-crucible-core,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,108.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,107.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/wire-eden-ecs-dependency,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,107.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,106.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-local-ai-assistant,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,106.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,105.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-vectorization-tool,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,105.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,104.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-mycelial-bridge-integration,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,104.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,103.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-os-directory-for-daemon,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,103.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,102.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-eden-ecs-rust-bridge,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,102.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,101.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-forge-engine-issues,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,101.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,100.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-ffi-pointer-truncation,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,100.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,99.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-missing-dimension-projection,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,99.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,98.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-meaningful-tests-magnetar-engine,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,98.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,97.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-eden-ecs-architecture,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,97.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,96.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-metacube-session-artifacts,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,96.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,95.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-architecture-vision-docs,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,95.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,94.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-terminal-orchestrator,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,94.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,93.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-metacube-code,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,93.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,92.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/replace-empty-file-with-folder,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,92.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,91.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-aethel-forge-consensus,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,91.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,90.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-metacube-blueprint-folder,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,90.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,89.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/commit-new-code-files,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,89.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,88.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/update-code-structure-and-readmes,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,88.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,87.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/commit-sli-modules-optimizations,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,87.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,86.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/push-components-to-repo,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,86.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,85.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-sli-folder-to-toolbox,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,85.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,84.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-sanctum-server-folder,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,84.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,83.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-sanctum-server-folder,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,83.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,82.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-server-specifications-folder,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,82.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,81.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-critical-fixes-panthetic-os,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,81.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,80.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/optimize-reduction-pipeline,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,80.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,79.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-metacube-blueprint-folder,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,79.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,78.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/deploy-tesla-pantheon-integration,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,78.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,77.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-hardened-features,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,77.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,76.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/commit-full-metacube-crate,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,76.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,75.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/optimize-tensor-decomposition,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,75.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,74.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/update-qnm-and-sym-modules,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,74.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,73.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-qnm-modules-architecture,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,73.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,72.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-ouroboros-processor,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,72.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,71.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-mythos-reinjection-protocol,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,71.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,70.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/copy-relevant-os-files,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,70.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,69.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/copy-files-to-elpis-folder,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,69.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,68.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-elpis-folder-and-copy-files,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,68.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,67.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-wombo-combo-architecture,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,67.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,60.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-critical-bugs-in-pr-35-36,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,60.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,63.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/stabilizing-chaotic-core-again,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,63.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,49.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/copilotenhance-ai-enabled-systems-rebase,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,49.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,51.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/rebase-critical-fixes-pr-36,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,51.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,48.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-numerical-stability-issues-rebase,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,48.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,47.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-security-improvements,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,47.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,46.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/rebase-ai-enabled-memory-management,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,46.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,45.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-mathematical-safety-improvements,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,45.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,44.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/reapply-magnetar-coherence-engine,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,44.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,41.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-unboundlocalerror-in-tests,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,41.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,43.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/resolve-merge-conflicts-critical-fixes,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,43.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,42.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-optimization-module-lexicon-gigas,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,42.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,40.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-genesis-pipeline-components,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,40.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,39.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/enhance-ai-enabled-systems,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,39.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,38.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-advanced-core-architectures,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,38.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,37.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-critical-code-issues,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,37.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,35.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-magnetar-coherence-engine,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,35.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,33.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-hyphal-symphony-quantum-support,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,33.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,34.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/summarize-aiospandora-integration,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,34.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,32.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-directory-structure,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,32.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,31.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-documentation-math-constraint-dynamics,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,31.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,30.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-ios-device-metrics-query,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,30.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,29.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/implement-universal-optimization-framework,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,29.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,28.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-constitutional-symbiont,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,28.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,27.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-giggle-forest-demo-spec,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,27.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,26.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-unreal-engine-subproject,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,26.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,25.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-initial-documentation-plugin-scaffold,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,25.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,24.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-ruff-command-syntax,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,24.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,23.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-init-method-signatures,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,23.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,22.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/fix-install-dependencies,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,22.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,21.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-pytest-test-suite,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,21.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,20.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/prepare-lol-d-zip-system,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,20.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,19.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-ggccd-rosetta-frameworks,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,19.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,18.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/finalize-code-updates,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,18.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,17.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-dna-helix-synthesis,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,17.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,16.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/update-lattice-configuration,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,16.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,15.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-phase-3-modular-systems,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,15.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,14.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/prepare-round-3-optimizations,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,14.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,13.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/update-symchaos-crucible,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,13.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,12.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/update-ggcc-lattice-equilibrium,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,12.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,11.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-metatoroid-module,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,11.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,10.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-unified-novelty-metric-module,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,10.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,9.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-cosmic-rosetta-kernel-v14,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,9.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,8.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-masterstack-kernel-v3-0,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,8.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,7.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/add-masterstack-kernel-v3-0,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,7.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,6.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/final-release-v2-0-f,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,6.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,5.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/finalize-epistemic-spec-v12,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,5.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,4.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/deploy-master-epistemic-spec-v1-1,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,4.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,3.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-master-epistemic-spec,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,3.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,2.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/create-masterstack-kernel-file,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,2.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,1.0,pr_envelope,,,,-1,-1,GitHub Copilot,autonomous_implementation,pr_branch_prefix,PLATFORM_WORKFLOW,copilot/integrate-ourob-cons-class,verified,pr,2026-07-23.r5
+AIOSPANDORA/Ouroboros,,1.0,pr_envelope,,,,-1,-1,,unknown,pr_unidentified_bot_author,WEAK_CONTEXT,copilot-swe-agent,unidentified,pr,2026-07-23.r5
+akige/sisoul,5675ee1e820e2359186c91cecc03264aa6675dbc,,focal_commit,1.0,"...
+- docs/internal/openai-compat-borrow.md: 用法 + env 表 + 错误码 + 隐私铁律.
+
+隐私: prompt 字串绝不进 metadata/log/错误; 错误 code 只暴露 class 名.
+限制 (v1): stream=true 返 503 not_implemented; function calling 透传无 OpenAI
+解析.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",982cc90bbeef6c4c03c646e154313ec8b67a51fa4631d0c8be6ac1464cd0b2ee,1028,1050,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,c161ecee9b0c355709917e26d028ff92cda92fa9,,focal_commit,1.0,"...ce + Alice 真解密
+- session_id ead4feab1de34958, prompt 11 tok, response 12 tok, 0 prompt 字串 leak in metadata
+
+Bob daemon stable via systemd-run --user --unit sisoul-bob-test (nohup+SSH 关闭信号会杀 daemon).
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",6780483afa83b70884b43b2efa93757d03854cac39376cdee28b134122af8ff0,1245,1267,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,67754446e9cce15887a88b25310a13c9324d4eda,,focal_commit,1.0,".../ vitest 158/158 pass (上轮 92 → +66) / build 153KB (+45KB Borrow+Lend)
+- Wave B' 总新 LOC ~5100 (Waku 2270 + Forwarder+did:key 1381 + Push 800 + PWA 1500-)
+
+WSL2 真跨网 e2e (P0-5) 待用户拍 GO 后 主会话 rsync + 跑.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",684d18ddd7a8e3993254cba34ab3c22886d5774b4f20ab3b9bbd5d561801622b,1037,1059,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,8ef6fe0629c87a35eac5d6e7b8e86477778fb5f9,,focal_commit,1.0,"test(e2e): wave-B-4 use regex routes (glob \*\* 拦截 friend/add 失败)
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",f52a5ef715eb007d991d30494effff3348114a08a0cff79648aa3f2a3bf526eb,67,89,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,97f9bd96d69e19cac2ed469cd23b8b5c7fe8a050,,focal_commit,1.0,"... in mocks
+
+EventSource reconnect loop in SSE mock 干扰 page.route 拦截致 friend/list
+返 500 (vite proxy fallback). 测试用 addInitScript 关 EventSource → my
+notifyStream typeof check fall back to no-op handle.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",2395b01a8f1f1b2d9a739313b23be102c32046f5b7a9008d4967ba784efe6bde,250,272,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,878186c1c5ed29af4c8c403a4e682253f391a89d,,focal_commit,1.0,"... 路由隔离 / wildcard query_store
+- payload > 1MB → WakuMessageTooLarge, topic 格式错 → WakuTopicInvalid
+- fallback chain 不抛 (nwaku → libp2p → mock)
+
+真跨网验证 (nwaku binary fork + NAT 穿透) 留主会话用 hx-ashui-wsl 跑.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",43f1b04dcc3f3fef0e8a65f8f10db91f27f5134344d24ccfdf20d732490a518f,1076,1098,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,ef6cb675e8a4cdde5c1156092476e17b5291d235,,focal_commit,1.0,"... Add Friend
+  modal 完整 / Borrow+Lend 完整流), Playwright route 拦截 mock daemon
+  无需真后端
+- routes-static.test.ts 加 Borrow/Lend; routes.spec.ts smoke 加 2 路由
+- 不动 src/sisoul/ Python (主会话 + agent-B1/B2/B3 改)
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",9ba09b65c0b672e5198ed100f63db75fbdc1c918afbf2060ee9519dedc99b546,1376,1398,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,982653ee7931f2c00832f7fd540d8d89377a0dad,,focal_commit,1.0,"...py (695 LOC) + daemon_routes/notify.py (211) + cli_commands/notify.py (168) + tests (39 pass) + borrow.py +44 hook.
+
+详 docs/internal/wave-B-3-push-report.md.
+obs: 36-Wave-B-朋友P2P优先打透-vck.md §4 P1-1.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",7f8c595160a7efd647b384dd436d1c657b7ad79a81e537ae62dfaba28f977c46,296,318,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,af4d446c3cf0c6c2918deada43ac0be72a775398,,focal_commit,1.0,"... 集成时: 把 InMemoryWakuTransport 换成
+sisoul.p2p.waku_transport.WakuTransport, 接口 1:1 兼容.
+
+obs: Infra-OPS/VibeCoderKit开源项目/36-Wave-B-朋友P2P优先打透-vck.md §4 P1-1
+report: docs/internal/wave-B-3-push-report.md
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",c1787c3161fab74ad81b311e98942815e798d4502ac6c498a28344c032398309,2000,2022,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,002bf6e0d438af812ccda954d944996a19c6223d,,focal_commit,1.0,"...allback. 旧 qa test
+test_arweave_upload_testnet_no_wallet_fake 期望 fake tx_id 不再适用.
+改名 + 期望 None. 想 fake 走 network='mock'.
+
+pytest 2334 pass / 0 fail / 21 skip (上轮 merge 后 2333 + 1 fail, 此 patch 修 1).
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",92bb3f792139bc858383249dca56a4a442a1cd936a22fe2a5896a3aa45b8a993,315,337,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,fdecf1f8c5f49b87b5e5cad0257522b39e1f521c,,focal_commit,1.0,"...J-2):
+- pytest tests/test_helios_smoke.py::test_helios_live_ethereum_mainnet_sync → 13.71s, head 25130000+
+- helios RSS 63 MB on macOS arm64
+- 全 34 helios tests pass + 1530 existing tests not broken
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",ee907f61fe2ce4bcc8ea790bc2b2c5af1a5b71c672edfc8587838c0b800e5776,582,604,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,57ef9948fac3d9d0ccb3c0506214b8fff56aff19,,focal_commit,1.0,"...matic/kyve)
+- Turbo /v1/rates: 7.4e12 winc = $24.43 USD
+- arweave.net height=1921138 alive (block 实时增长)
+- PWA dist 真 zip 33857B 14 files free tier $0.0008
+
+详 docs/internal/wave-A-2-arweave-report.md
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",40794e25973b0342996a9092b06d88a21e5d0190f3d81e8385c1f5d54f27f910,1738,1760,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,4bff6fa143fc30a5b9aca423661462544e5e7a0b,,focal_commit,1.0,"...
+
+manual smoke (在开发机):
+  cargo install --git https://github.com/a16z/helios --bin helios  # 装好 ~/.cargo/bin/helios
+  pytest tests/test_helios_smoke.py::test_helios_live_ethereum_mainnet_sync  # ~30s
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",203596e727c63c4752051f1660a8c1a235d49779476ce046fa4046b869bd5cd5,1315,1337,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,bd14a38fefdab73166e83333d74d55ddd437fa73,,focal_commit,1.0,"...oundation + DO bootstrap)
+- cat sha256 roundtrip 一致 90f25eaa9da24632...
+
+测试: 42 新 case + 101 现有 (skill_ipfs/skill_borrow/cli_skill/cli_snapshot/
+daemon_routes_skill/daemon_routes_snapshot) 全过, 0 回归.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",2a621c9589907991059153f0bc9b6fc08e6deb9a976ea9fafabeff0e29248f4c,1690,1712,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,c9b48f0d292f84bf1aa8affbcb264273e0b7f41e,,focal_commit,1.0,"...5 STUN 探活 CLI
+- tests/test_stun_pool.py 23 case (mock + real Google STUN smoke
+  反射 IP 198.51.100.3 验证), tests/test_cli_peer.py 6 case
+- 60/60 passed, 不破现有 17 transport / 4 two-instance / 10 cli_p2p
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",f2018b5862a1b3ce222e54bc6c24e4f887b5b2572dc5766fb52ec5b8eab7cb4a,732,754,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,801850344b9bc86872abaaa95df56c63dfd65acf,,focal_commit,1.0,"...1.0 ship 10004 行 (subagent late flush)
+
+P1-4 白皮书 subagent (55 min 跑) 最终落 10004 行 (上一 commit 时只 flush 1593 行).
+6 章: Abstract / Introduction / Architecture / Cryptography / Decentralization / Roadmap.
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",f9792e9697fbcdd1bb11f1a632a2e0ca4f30343e75bff0a9340c8bb826b70468,225,247,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,72eacceaf5d1a0aa4863028e07f33a5604c08fee,,focal_commit,1.0,"...lock 但 OZ 仍要 block.number)
+4) test_Execute_AfterTimelock: token.MINTER_ROLE() 先存量, 防消耗 vm.prank
+
+forge test 真验收: 53 pass / 0 fail / 0 skip (3 suite: SisoulGov 28 + PIPRegistry 13 + SkillRegistry 12)
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",2eeb98e351436f8c82e47687d6ec0fdc3978bc0e43d42410af6cc8b13e8bceaa,575,597,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+akige/sisoul,928d2e9e80e2b49c8edeab103e061259d38de51c,,focal_commit,1.0,"... dist 104KB
+- 全 TODO 残留: 仅 Phase 5+ documented future scope (X3DH ephemeral / Gemini SDK 迁移 / LLM auto-eval goal alignment)
+
+vault clean: dev/sisoul/ 948M 已删 (commit 2e38c99af on /Users/as/obs/asas)
+
+Co-Authored-By: Claude Opus 4.7 (1M context) <noreply@anthropic.com>",365f8f92f926b04c7030c7de61b71d0e971ff6517dc50c6cb83a59d3729da8c8,2140,2162,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+Ame1ia4/DESperate,2b1a7732795b4f53ca6c69b791092d789b5e1266,11,pr_sibling_commit,1.0,"...ratchet (package doesn't exist on PyPI; not imported)
+- fix Windows PermissionError in header_counter._persist: wrap directory
+  fsync in sys.platform check (os.open on a directory fails on Windows)
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",b55c175e8edf13f31497bc8639c1db5e71c165bc3493d10c5e905f922cf9425e,314,336,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
+Ame1ia4/DESperate,2b1a7732795b4f53ca6c69b791092d789b5e1266,,focal_commit,1.0,"...ratchet (package doesn't exist on PyPI; not imported)
+- fix Windows PermissionError in header_counter._persist: wrap directory
+  fsync in sys.platform check (os.open on a directory fails on Windows)
+
+Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>",b55c175e8edf13f31497bc8639c1db5e71c165bc3493d10c5e905f922cf9425e,314,336,Claude Code,interactive_assistant,commit_trailer,STRUCTURED_ATTRIBUTION,Co-Authored-By: Claude,verified,commit,2026-07-23.r5
