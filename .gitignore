@@ -3,3 +3,5 @@
 **/repositories/
 __pycache__/
 .DS_Store
+.venv/
+pqc_agent_runs/
