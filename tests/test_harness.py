@@ -179,6 +179,7 @@ def test_real_langchain_agent_loop_with_fake_model_and_mcp(monkeypatch):
 
     model = FakeModel(responses=[
         AIMessage(content="", tool_calls=[{"name": "github_commit", "args": {"page": 1}, "id": "call1"}]),
+        AIMessage(content="", tool_calls=[{"name": "github_file", "args": {"path": "a.py", "revision": "HEAD^"}, "id": "bad-revision"}]),
         AIMessage(content="", tool_calls=[{"name": "Classification", "id": "call2", "args": {
             "label": "NEITHER", "reason": "unrelated", "change_kind": ["code"],
             "evidence": [{"revision": SHA, "path": "a.py", "observation": "unrelated"}],

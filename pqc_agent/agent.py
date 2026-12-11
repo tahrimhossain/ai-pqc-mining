@@ -51,7 +51,7 @@ class RateGate:
 
 async def classify(job, config):
     from langchain.agents import create_agent
-    from langchain.agents.middleware import ModelCallLimitMiddleware, ToolCallLimitMiddleware
+    from langchain.agents.middleware import ModelCallLimitMiddleware, ToolCallLimitMiddleware, ToolErrorMiddleware
     from langchain.agents.structured_output import ToolStrategy
     from langchain.mcp import MCPAdapter
     from langchain.tools import tool
@@ -112,11 +112,21 @@ async def classify(job, config):
                                base_url=config["model_base_url"], max_retries=0,
                                timeout=config["model_timeout"])
             rubric = Path(__file__).with_name("rubric.txt").read_text(encoding="utf-8")
+
+            def handle_invalid_tool_input(error, request):
+                if isinstance(error, ValueError):
+                    return ("Invalid tool input. For github_file, provide a valid repository path "
+                            "and full 40-character revision SHA. For github_commit, page must be 1–30.")
+                return None
+
             agent = create_agent(
                 model=model, tools=[github_commit, github_file, sandbox_bash],
                 system_prompt=rubric,
-                response_format=ToolStrategy(Classification, handle_errors=False),
-                middleware=[ModelCallLimitMiddleware(run_limit=config["max_model_calls"], exit_behavior="error"),
+                # Give the agent a chance to correct malformed output; model and
+                # tool call limits still bound the number of repair attempts.
+                response_format=ToolStrategy(Classification, handle_errors=True),
+                middleware=[ToolErrorMiddleware(on_error=handle_invalid_tool_input),
+                            ModelCallLimitMiddleware(run_limit=config["max_model_calls"], exit_behavior="error"),
                             ToolCallLimitMiddleware(run_limit=config["max_tool_calls"], exit_behavior="error")],
             )
             callbacks = []
