@@ -1,5 +1,8 @@
 # PQC / AI Repository Mining Pipeline
 
+For the separate experimental LangChain commit-classification harness, see
+[`AGENT_HARNESS.md`](AGENT_HARNESS.md). It does not overwrite existing datasets.
+
 Collect GitHub repositories using `liboqs-python`, identify commits with evidence of AI assistance, and flag Python changes containing post-quantum cryptography (PQC) keywords.
 
 ## Code

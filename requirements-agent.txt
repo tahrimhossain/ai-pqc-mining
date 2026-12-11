@@ -1,0 +1,6 @@
+langchain[mcp]==1.5.3
+langchain-openai==1.8.8
+fastmcp==4.2.7
+pydantic==2.14.4
+langfuse==5.3.0
+pytest==9.2.0
