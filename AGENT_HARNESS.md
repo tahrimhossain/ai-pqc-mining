@@ -61,6 +61,14 @@ The optional `--langfuse` init flag enables Langfuse callbacks. Configure its
 credentials separately, and decide on retention and privacy before enabling it:
 traces may include repository content. The ledger is authoritative.
 
+Failed jobs record a sanitized category and reason instead of a bare exception
+type: `source_unavailable` (GitHub reported the commit not found or
+inaccessible; excluded by `retry`), `github_request_failed`,
+`classification_rejected`, `invalid_agent_output`, `agent_budget_exceeded`,
+`timeout`, and `internal_error`. Reasons never include provider messages,
+repository content, or credentials. An unavailable source is recorded as a
+processing failure with no classification — never as NEITHER or UNCERTAIN.
+
 `evaluate --annotations FILE.csv` expects columns `predicted`, `reference`, and
 `inclusion_probability`; it prints raw and inverse-probability-weighted
 confusion matrices and per-class precision/recall. It does not calculate

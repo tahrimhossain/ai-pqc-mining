@@ -21,8 +21,9 @@ def defaults(args):
         "model": args.model, "model_base_url": args.model_base_url,
         "github_mcp_url": args.github_mcp_url, "sandbox_image": args.sandbox_image,
         "shell_timeout": 20, "model_timeout": 120, "attempt_timeout": args.attempt_timeout,
-        "max_tool_chars": 100000, "max_model_calls": args.max_model_calls,
-        "max_tool_calls": args.max_tool_calls, "langfuse": args.langfuse,
+        "max_tool_chars": args.max_tool_chars, "max_model_calls": args.max_model_calls,
+        "max_tool_calls": args.max_tool_calls, "files_per_page": args.files_per_page,
+        "langfuse": args.langfuse,
         "github_interval": args.github_interval,
     }
 
@@ -68,7 +69,7 @@ def sample(args):
 
 
 async def run_async(args):
-    from .agent import RateGate, classify
+    from .agent import RateGate, classify, failure_category
     from .sandbox import docker
     db = db_open(args.db)
     row = db.execute("SELECT config_json FROM runs WHERE id=?", (args.run_id,)).fetchone()
@@ -80,7 +81,10 @@ async def run_async(args):
         raise ValueError("rubric changed since initialization; create a new run")
     if not os.environ.get("GITHUB_TOKEN") or not os.environ.get("ZAI_API_KEY"):
         raise ValueError("GITHUB_TOKEN and ZAI_API_KEY must be set")
-    docker("image", "inspect", config["sandbox_image"])
+    try:
+        docker("image", "inspect", config["sandbox_image"])
+    except Exception as e:
+        raise ValueError(f"sandbox image {config['sandbox_image']} unavailable — run: docker pull {config['sandbox_image']}") from e
     config["github_gate"] = RateGate(config["github_interval"])
     lease_seconds = config["attempt_timeout"] + 120
     counter = 0
@@ -101,9 +105,11 @@ async def run_async(args):
                 try:
                     result = await classify(job, config)
                 except Exception as e:
-                    # Provider and tool exceptions can contain secrets or source content.
-                    storage.finish(conn, job, error=type(e).__name__)
-                    print(f"FAILED {job['repository']}@{job['sha']} ({type(e).__name__})", file=sys.stderr)
+                    # Provider and tool exceptions can contain secrets or source
+                    # content; failure_category returns sanitized text only.
+                    category, reason = failure_category(e)
+                    storage.finish(conn, job, error=f"{category}: {reason}")
+                    print(f"FAILED {job['repository']}@{job['sha']} ({category})", file=sys.stderr)
                 else:
                     storage.finish(conn, job, result=result)
                     print(f"{result['label']} {job['repository']}@{job['sha']}", flush=True)
@@ -151,8 +157,12 @@ def export(args):
 def retry(args):
     db = db_open(args.db)
     try:
-        cur = db.execute("UPDATE jobs SET state='queued', attempts=0, error=NULL WHERE run_id=? AND state='failed'", (args.run_id,))
-        print(f"Requeued {cur.rowcount} failed jobs")
+        cur = db.execute("""UPDATE jobs SET state='queued', attempts=0, error=NULL
+          WHERE run_id=? AND state='failed'
+            AND (error IS NULL OR error NOT LIKE 'source_unavailable:%')""", (args.run_id,))
+        skipped = db.execute("""SELECT COUNT(*) n FROM jobs WHERE run_id=? AND state='failed'
+          AND error LIKE 'source_unavailable:%'""", (args.run_id,)).fetchone()["n"]
+        print(f"Requeued {cur.rowcount} failed jobs; skipped {skipped} unavailable sources")
     finally:
         db.close()
 
@@ -190,8 +200,12 @@ def parser():
     x.add_argument("--github-mcp-url", default="https://api.githubcopilot.com/mcp/readonly")
     x.add_argument("--sandbox-image", default="bash:5.2")
     x.add_argument("--attempt-timeout", type=positive, default=300)
-    x.add_argument("--max-model-calls", type=positive, default=10)
-    x.add_argument("--max-tool-calls", type=positive, default=20)
+    x.add_argument("--max-model-calls", type=positive, default=16)
+    x.add_argument("--max-tool-calls", type=positive, default=30)
+    x.add_argument("--files-per-page", type=positive, default=10,
+                   help="changed files per github_commit page; smaller pages keep responses under the character cap")
+    x.add_argument("--max-tool-chars", type=positive, default=100000,
+                   help="cap per GitHub tool response, in characters")
     x.add_argument("--github-interval", type=float, default=1.0)
     x.add_argument("--langfuse", action="store_true")
     x.set_defaults(func=init)
